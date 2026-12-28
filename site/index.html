@@ -20,6 +20,15 @@
 <p id="error" role="alert" hidden></p>
 
 <main id="start">
+  <details>
+    <summary>Saved games (<span id="saved-count">0</span>)</summary>
+    <p id="saved-empty" class="dim">Open a game and choose Save game to keep it here.</p>
+    <ul id="saved" class="list"></ul>
+  </details>
+  <details id="recent-section">
+    <summary>Recent reviews (<span id="recent-count">0</span>)</summary>
+    <ul id="recent" class="list"></ul>
+  </details>
   <section>
     <h2>Find a Chess.com game</h2>
     <form id="search">
@@ -37,13 +46,13 @@
       <button disabled>Review game</button>
     </form>
   </section>
-  <section id="saved-section">
-    <h2>Saved on this device</h2>
-    <ul id="saved" class="list"></ul>
-  </section>
 </main>
 
 <main id="review" hidden>
+  <div id="toolbar">
+    <button type="button" id="back">← Back to search</button>
+    <button type="button" id="save" aria-pressed="false">☆ Save game</button>
+  </div>
   <div id="play">
     <div class="player" id="top"></div>
     <div id="board-row">
@@ -61,6 +70,17 @@
     </nav>
   </div>
   <div id="report">
+    <section id="lines" aria-label="Engine lines">
+      <div id="lines-head">
+        <h2>Engine lines</h2><span id="lines-depth" class="dim"></span>
+        <button type="button" id="more-lines" aria-expanded="false">Show 10 lines</button>
+      </div>
+      <div id="line" hidden>
+        <div id="line-moves"></div>
+        <button type="button" id="leave-line">Back to game</button>
+      </div>
+      <ol id="line-list"></ol>
+    </section>
     <p id="status" role="status"></p>
     <progress id="progress" aria-label="Analysis progress"></progress>
     <svg id="graph" viewBox="0 0 100 30" preserveAspectRatio="none" role="img" aria-label="White's winning chance through the game"></svg>

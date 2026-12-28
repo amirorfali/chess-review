@@ -15,22 +15,66 @@ function ask(command, until, each = () => {}) {
   })]);
 }
 
-let queue = ask('uci', 'uciok').then(() => {
-  worker.postMessage('setoption name MultiPV value 2');
-  return ask('isready', 'readyok');
-});
+const ready = ask('uci', 'uciok').then(() => ask('isready', 'readyok'));
 
-/** Evaluate the position after `moves` (UCI) from `fen`. Scores are from White's side. */
-export function evaluate(fen, moves, depth, whiteToMove) {
-  const job = queue.then(async () => {
-    const lines = {};
-    worker.postMessage(`position fen ${fen}${moves.length ? ' moves ' + moves.join(' ') : ''}`);
-    await ask(`go depth ${depth}`, 'bestmove', line => {
-      const m = line.match(/ multipv (\d) score (cp|mate) (-?\d+) (?!lowerbound|upperbound).* pv (\S+)/);
-      if (m) lines[m[1]] = { score: { [m[2]]: Number(m[3]) * (whiteToMove ? 1 : -1) }, best: m[4] };
+// One engine does everything, to spare phones. Lines for the position on screen interrupt the game analysis.
+const jobs = [];
+let current = null;
+let working = false;
+
+// Next in line, but behind a waiting search for lines.
+const putFirst = job => jobs.splice(!job.onUpdate && jobs[0]?.onUpdate ? 1 : 0, 0, job);
+
+async function work() {
+  if (working) return;
+  working = true;
+  await ready;
+  while ((current = jobs.shift())) {
+    const job = current, lines = [];
+    worker.postMessage(`setoption name MultiPV value ${job.count}`);
+    worker.postMessage(`position fen ${job.fen}${job.moves.length ? ' moves ' + job.moves.join(' ') : ''}`);
+    await ask(`go depth ${job.depth}`, 'bestmove', text => {
+      const m = text.match(/ depth (\d+) .* multipv (\d+) score (cp|mate) (-?\d+) (?!lowerbound|upperbound).* pv (.+)/);
+      if (!m) return;
+      lines[m[2] - 1] = { depth: Number(m[1]), score: { [m[3]]: Number(m[4]) * (job.whiteToMove ? 1 : -1) }, moves: m[5].trim().split(' ') };
+      if (!job.stopped && Number(m[2]) === job.count) job.onUpdate?.(lines.slice());
     });
-    return { score: lines[1].score, best: lines[1].best, second: lines[2]?.score };
-  });
-  queue = job.catch(() => {});
-  return job;
+    if (!job.stopped) job.resolve(lines);
+    else if (!job.onUpdate) putFirst({ ...job, stopped: false });
+  }
+  working = false;
+}
+
+function add(job, first) {
+  return Promise.race([broken, new Promise(resolve => {
+    if (first) putFirst({ ...job, resolve });
+    else jobs.push({ ...job, resolve });
+    work().catch(() => {});
+  })]);
+}
+
+function stop() {
+  if (!current || current.stopped) return;
+  current.stopped = true;
+  worker.postMessage('stop');
+}
+
+/** Evaluate the position after `moves` (UCI) from `fen`. Scores are from White's side. `first` skips ahead of other evaluations. */
+export async function evaluate(fen, moves, depth, whiteToMove, first = false) {
+  const lines = await add({ fen, moves, depth, whiteToMove, count: 2 }, first);
+  return { score: lines[0].score, best: lines[0].moves[0], second: lines[1]?.score };
+}
+
+/** Stop looking for lines, if a search is waiting or running. */
+export function cancelLines() {
+  const waiting = jobs.findIndex(job => job.onUpdate);
+  if (waiting >= 0) jobs.splice(waiting, 1);
+  if (current?.onUpdate) stop();
+}
+
+/** Find the best `count` lines, at most the number of legal moves. `onUpdate` gets them at each depth. Replaces any earlier search for lines. */
+export function findLines(fen, moves, depth, whiteToMove, count, onUpdate) {
+  cancelLines();
+  stop();
+  return add({ fen, moves, depth, whiteToMove, count, onUpdate }, true);
 }
