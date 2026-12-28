@@ -8,4 +8,4 @@ Reviews chess games in the browser with Stockfish. Not affiliated with Chess.com
 
 Cloudflare Pages settings: build command `npm run build`, output folder `site`.
 
-Label rules are in `site/rules.js`. The cut-offs from Best to Blunder are the ones Chess.com publishes. The rules for Brilliant, Great, Miss and Tricky are our own guesses.
+Label rules are in `site/rules.js`. The cut-offs from Best to Mistake are the ones Chess.com publishes. Brilliant, Great, Miss, Tricky, the Blunder cut-off below 1200 and the accuracy score are our own, tuned on seven reviewed games played near 700.

@@ -32,12 +32,11 @@ for (const file of readdirSync(at('games'))) {
       : await evaluate(moves[0].before, moves.slice(0, i).map(m => m.lan), 16, white));
   }
   const book = bookLength(moves, openings).n;
-  let prevLoss = 0, matched = 0;
+  let matched = 0;
   const accuracy = { w: [], b: [] };
   moves.forEach((move, i) => {
-    const r = review(move, moves[i - 1], evals[i], evals[i + 1], Number(move.color === 'w' ? WhiteElo : BlackElo), i < book, prevLoss);
-    prevLoss = r.loss;
-    accuracy[move.color].push(r.accuracy);
+    const r = review(move, moves[i - 1], evals[i], evals[i + 1], Number(move.color === 'w' ? WhiteElo : BlackElo), i < book);
+    accuracy[move.color].push(r.loss);
     const key = `${move.before.split(' ')[5]}${move.color === 'w' ? '.' : '...'}${move.san.replace(/[+#]/, '')}`;
     const want = expected.marked[key];
     if (want ? want === r.label : !MARKED.includes(r.label)) matched++;

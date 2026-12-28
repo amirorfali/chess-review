@@ -7,8 +7,8 @@ import { bookLength, gameAccuracy, isSacrifice, review } from '../site/rules.js'
 const START = new Chess().fen();
 const mv = (fen, san) => new Chess(fen).move(san);
 const cp = n => ({ cp: n });
-const label = (move, { from, to, second = from, best = 'a1a1', rating = 1500, prev, prevLoss = 0, book = false }) =>
-  review(move, prev, { score: cp(from), second: second === null ? undefined : cp(second), best }, { score: cp(to) }, rating, book, prevLoss).label;
+const label = (move, { from, to, second = from, best = 'a1a1', rating = 1500, prev, book = false }) =>
+  review(move, prev, { score: cp(from), second: second === null ? undefined : cp(second), best }, { score: cp(to) }, rating, book).label;
 
 test('published cut-offs, for both colours', () => {
   const e4 = mv(START, 'e4'), e5 = mv(e4.after, 'e5');
@@ -46,17 +46,17 @@ test('great is an only move, but not an obvious recapture', () => {
   assert.equal(label(back, { from: 0, to: 0, second: 300, best: back.lan, prev: d5 }), 'best');
 });
 
-test('miss hands back a gift, blunder goes below where it started', () => {
+test('miss lets a clear advantage slip, blunder ends up worse', () => {
   const e4 = mv(START, 'e4');
-  assert.equal(label(e4, { from: 300, to: 0, prevLoss: 0.25 }), 'miss');
-  assert.equal(label(e4, { from: 300, to: -500, prevLoss: 0.25 }), 'blunder');
-  assert.equal(label(e4, { from: 300, to: -50 }), 'blunder');
+  assert.equal(label(e4, { from: 300, to: 0 }), 'miss');
+  assert.equal(label(e4, { from: 300, to: -500 }), 'blunder');
+  assert.equal(label(e4, { from: 0, to: -100, rating: 700 }), 'inaccuracy');
 });
 
 test('tricky is a second-rate move with a threat the best move lacks', () => {
   // Nb6 forks two rooks.
   const start = 'r1r5/7k/8/3N4/8/8/7P/4K3 w - - 0 1', fork = mv(start, 'Nb6');
-  assert.equal(label(fork, { from: 100, to: 60, best: 'h2h3' }), 'tricky');
+  assert.equal(label(fork, { from: 100, to: 65, best: 'h2h3' }), 'tricky');
   assert.equal(label(mv(start, 'h4'), { from: 100, to: 60, best: 'd5b6' }), 'good');
 });
 
@@ -65,7 +65,7 @@ test('opening book and accuracy', () => {
   const book = pgn => { const c = new Chess(); c.loadPgn(pgn); return bookLength(c.history({ verbose: true }), openings); };
   assert.equal(book('1. Nf3 Nc6 2. e4 e5 3. Bb5 h5').name, 'C60 Ruy Lopez');
   assert.equal(book('1. Nf3 Nc6 2. e4 e5 3. Bb5 h5').n, 5);
-  assert.equal(gameAccuracy([100, 100]), 100);
-  assert.ok(gameAccuracy([100, 0]) < 50);
+  assert.equal(gameAccuracy([0, 0]), 100);
+  assert.ok(gameAccuracy([0, 0.5]) < 50);
   assert.equal(gameAccuracy([]), null);
 });

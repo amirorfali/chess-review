@@ -99,39 +99,37 @@ export function bookLength(moves, openings) {
   return { n, name };
 }
 
-/** Label one move. `before`/`after` are {score, second, best} evaluations; `prevLoss` is what the opponent just gave away. */
-export function review(move, prev, before, after, rating, inBook, prevLoss) {
+/** Label one move. `before`/`after` are {score, second, best} evaluations. */
+export function review(move, prev, before, after, rating, inBook) {
   const mine = score => (move.color === 'w' ? whiteWin(score, rating) : 1 - whiteWin(score, rating));
   const was = mine(before.score), now = mine(after.score);
   const isBest = move.lan === before.best;
   const loss = isBest ? 0 : Math.max(0, was - now);
-  // Accuracy curve published by Lichess: https://lichess.org/page/accuracy
-  const accuracy = Math.min(100, Math.max(0, 103.1668 * Math.exp(-4.354 * loss) - 3.1669));
-  return { loss, accuracy, label: label() };
+  return { loss, label: label() };
 
   function label() {
     if (inBook) return 'book';
     if (!before.second) return 'forced';
     const other = mine(before.second);
-    // Cut-offs up to "blunder" are Chess.com's published ones. The rest below are our own guesses.
-    if (loss < 0.02 && now >= 0.5 && other < 0.9 && (move.sacrifice ??= isSacrifice(move))) return 'brilliant';
-    const onlyMoveGap = rating < 1200 ? 0.1 : 0.15;
-    if (isBest && was >= 0.4 && other < 0.7 && was - other >= onlyMoveGap && !isRecapture(move, prev)) return 'great';
+    // Cut-offs up to "mistake" are Chess.com's published ones. The rest are our own, tuned on seven reviewed games.
+    // shortcut: those games were all played near 700, retune the `beginner` numbers when stronger games are added
+    const beginner = rating < 1200;
+    if (loss < 0.05 && now >= 0.45 && other < 0.9 && (move.sacrifice ??= isSacrifice(move))) return 'brilliant';
+    const onlyMoveGap = beginner ? 0.06 : 0.15;
+    if (isBest && !move.san.endsWith('#') && was >= 0.4 && other < 0.7 && was - other >= onlyMoveGap && !isRecapture(move, prev)) return 'great';
     if (loss === 0) return 'best';
     if (loss < 0.02) return 'excellent';
-    // Gave back what the opponent's error had just offered, without ending up worse than before it.
-    if (loss >= 0.1 && prevLoss >= 0.1 && now >= was - prevLoss - 0.05) return 'miss';
-    if (loss < 0.1 && isTricky(move, prev, before.best)) return 'tricky';
+    // Let a clear advantage slip, but the game is still close.
+    if (loss >= 0.1 && was >= 0.62 && now >= 0.4) return 'miss';
+    if (loss < 0.05 && isTricky(move, prev, before.best)) return 'tricky';
     if (loss < 0.05) return 'good';
     if (loss < 0.1) return 'inaccuracy';
-    return loss < 0.2 ? 'mistake' : 'blunder';
+    return loss < (beginner ? 0.25 : 0.2) ? 'mistake' : 'blunder';
   }
 }
 
-/** Game accuracy: mean of the plain and harmonic means, so that one terrible move still counts. */
-export function gameAccuracy(values) {
-  if (!values.length) return null;
-  const mean = values.reduce((a, b) => a + b) / values.length;
-  const harmonic = values.length / values.reduce((a, b) => a + 1 / Math.max(b, 1), 0);
-  return (mean + harmonic) / 2;
+/** Game accuracy from the win chance lost on each move. The curve is fitted to seven reviewed games. */
+export function gameAccuracy(losses) {
+  if (!losses.length) return null;
+  return 100 * Math.exp(-8.25 * losses.reduce((a, b) => a + b) / losses.length);
 }

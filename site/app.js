@@ -181,14 +181,12 @@ async function analyse(g) {
 }
 
 function labelMoves(g) {
-  let prevLoss = 0;
   g.reviews = [];
   for (const [i, move] of g.moves.entries()) {
     // Compare two scores from the same pass, since depths are not comparable.
     const evals = g.deep[i + 1] ? g.deep : g.quick;
     if (!evals[i + 1]) break;
-    const r = review(move, g.moves[i - 1], evals[i], evals[i + 1], g.ratings[move.color], i < g.book.n, prevLoss);
-    prevLoss = r.loss;
+    const r = review(move, g.moves[i - 1], evals[i], evals[i + 1], g.ratings[move.color], i < g.book.n);
     g.reviews.push(r);
   }
 }
@@ -211,7 +209,7 @@ function renderReport() {
   $('progress').value = quickDone ? deep.length : quick.length;
 
   const by = color => reviews.filter((_, i) => moves[i].color === color);
-  const accuracy = color => gameAccuracy(by(color).map(r => r.accuracy))?.toFixed(1) ?? '–';
+  const accuracy = color => gameAccuracy(by(color).map(r => r.loss))?.toFixed(1) ?? '–';
   const row = (head, ...cells) => {
     const th = el('th', {}, ...[head].flat());
     th.scope = 'row';
@@ -316,3 +314,5 @@ $('home').addEventListener('click', () => {
 
 $('username').value = localStorage.getItem('username') ?? '';
 listSaved();
+// Disabled in the HTML, so a click before this file loads cannot reload the page.
+for (const button of document.querySelectorAll('form button')) button.disabled = false;
