@@ -217,12 +217,18 @@ async function assess(start, moves, depth, first) {
 }
 
 function labelMoves(g) {
+  const old = g.reviews ?? [];
   g.reviews = [];
+  let prevLoss = 0;
   for (const [i, move] of g.moves.entries()) {
     // Compare two scores from the same pass, since depths are not comparable.
     const evals = g.deep[i + 1] ? g.deep : g.quick;
     if (!evals[i + 1]) break;
-    const r = review(move, g.moves[i - 1], evals[i], evals[i + 1], g.ratings[move.color], i < g.book.n);
+    // This runs after every evaluation, so keep the labels whose scores did not change.
+    const input = [evals[i], evals[i + 1], prevLoss];
+    const r = old[i]?.input.every((value, n) => value === input[n]) ? old[i]
+      : { input, ...review(move, g.moves[i - 1], evals[i], evals[i + 1], g.ratings[move.color], i < g.book.n, prevLoss) };
+    prevLoss = r.loss;
     g.reviews.push(r);
   }
 }
@@ -341,7 +347,8 @@ const moveNumber = (move, first) => {
 function lineReview(at) {
   const move = line.moves[at - 1], before = line.evals[at - 1], after = line.evals[at];
   if (!before || !after) return undefined;
-  return review(move, line.moves[at - 2] ?? game.moves[ply - 1], before, after, game.ratings[move.color], false);
+  const prevLoss = at > 1 ? lineReview(at - 1).loss : game.reviews[ply - 1]?.loss ?? 0;
+  return review(move, line.moves[at - 2] ?? game.moves[ply - 1], before, after, game.ratings[move.color], false, prevLoss);
 }
 
 function renderLine() {

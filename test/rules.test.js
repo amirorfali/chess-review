@@ -7,8 +7,8 @@ import { bookLength, gameAccuracy, isSacrifice, review } from '../site/rules.js'
 const START = new Chess().fen();
 const mv = (fen, san) => new Chess(fen).move(san);
 const cp = n => ({ cp: n });
-const label = (move, { from, to, second = from, best = 'a1a1', rating = 1500, prev, book = false }) =>
-  review(move, prev, { score: cp(from), second: second === null ? undefined : cp(second), best }, { score: cp(to) }, rating, book).label;
+const label = (move, { from, to, second = from, best = 'a1a1', rating = 1500, prev, prevLoss = 0, book = false }) =>
+  review(move, prev, { score: cp(from), second: second === null ? undefined : cp(second), best }, { score: cp(to) }, rating, book, prevLoss).label;
 
 test('published cut-offs, for both colours', () => {
   const e4 = mv(START, 'e4'), e5 = mv(e4.after, 'e5');
@@ -27,6 +27,8 @@ test('sacrifices are real material offers, not trades', () => {
   // Ruy Lopez exchange: bishop for knight.
   assert.ok(!isSacrifice(mv('r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4', 'Bxc6')));
   assert.ok(!isSacrifice(mv(START, 'e4')));
+  // The knight on g4 can be taken, but the h4 pawn then takes a bishop.
+  assert.ok(!isSacrifice(mv('k7/8/8/7p/6n1/6BP/8/K7 b - - 0 1', 'h4')));
   // Bd5 can be taken by the f6 knight, but that knight is pinned to the queen.
   assert.ok(!isSacrifice(mv('1rbqr1k1/5pbp/2n2np1/1p4B1/p7/1BNP1N1P/PPP2PP1/R2Q1RK1 w - - 0 18', 'Bd5')));
 });
@@ -46,6 +48,16 @@ test('great is an only move, but not an obvious recapture', () => {
   const d5 = mv('rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2', 'exd5');
   const back = mv(d5.after, 'Qxd5');
   assert.equal(label(back, { from: 0, to: 0, second: 300, best: back.lan, prev: d5 }), 'best');
+});
+
+test('punishing a big mistake is great, letting a quick mate slip is a miss', () => {
+  const e4 = mv(START, 'e4');
+  assert.equal(label(e4, { from: 200, to: 200, second: 190, best: 'e2e4', prevLoss: 0.3 }), 'great');
+  assert.equal(label(e4, { from: 200, to: 200, second: 190, best: 'e2e4', prevLoss: 0.1 }), 'best');
+  const mates = (from, to) => review(e4, undefined, { score: { mate: from }, second: { mate: from }, best: 'a1a1' }, { score: { mate: to } }, 1500, false, 0).label;
+  assert.equal(mates(2, 8), 'miss');
+  assert.equal(mates(2, 2), 'best');
+  assert.equal(mates(5, 9), 'best');
 });
 
 test('miss lets a clear advantage slip, blunder ends up worse', () => {

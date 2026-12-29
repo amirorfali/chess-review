@@ -39,34 +39,45 @@ export function whiteWin(score, rating) {
 
 const VALUE = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 100 };
 
-const captures = chess => chess.moves({ verbose: true }).filter(m => m.captured);
+const enemyPieces = chess => chess.board().flat().filter(p => p && p.color !== chess.turn()).map(p => p.square);
+
+// attackers() ignores pins to the king, so a capture may turn out to be illegal.
+function capture(chess, from, to) {
+  try {
+    return chess.move({ from, to, promotion: 'q' });
+  } catch {
+    return null;
+  }
+}
 
 // Material the side to move wins by capturing on `square`, if both sides trade sensibly.
 function exchange(chess, square) {
-  const takes = captures(chess).filter(m => m.to === square);
-  if (!takes.length) return 0;
-  const m = takes.reduce((a, b) => (VALUE[b.piece] < VALUE[a.piece] ? b : a));
-  chess.move(m);
-  const gain = VALUE[m.captured] - exchange(chess, square);
-  chess.undo();
-  return Math.max(0, gain);
+  const attackers = chess.attackers(square, chess.turn()).sort((a, b) => VALUE[chess.get(a).type] - VALUE[chess.get(b).type]);
+  for (const from of attackers) {
+    const taken = capture(chess, from, square);
+    if (!taken) continue;
+    const gain = VALUE[taken.captured] - exchange(chess, square);
+    chess.undo();
+    return Math.max(0, gain);
+  }
+  return 0;
 }
 
 export function isSacrifice(move) {
-  const chess = new Chess(move.after);
-  // Count replies that the capture itself opens up, not just recaptures: a pinned piece may leave its queen hanging.
-  const lost = Math.max(0, ...captures(chess).map(m => {
-    chess.move(m);
-    const replies = captures(chess);
-    chess.undo();
-    const opened = replies.filter(c => c.to === m.to || !chess.attackers(c.to, move.color).includes(c.from));
-    chess.move(m);
-    const reply = Math.max(0, ...[...new Set(opened.map(c => c.to))].map(square => exchange(chess, square)));
-    chess.undo();
-    return VALUE[m.captured] - reply;
-  }));
+  const chess = new Chess(move.after), enemy = chess.turn();
   const gained = (move.captured ? VALUE[move.captured] : 0) + (move.promotion ? VALUE[move.promotion] - 1 : 0);
-  return lost - gained >= 2;
+  const attacked = {};
+  for (const p of chess.board().flat()) if (p?.color === enemy) attacked[p.square] = chess.attackers(p.square, move.color);
+  // Count replies the capture opens up, since a pinned piece may leave its queen hanging, and replies by the moved piece,
+  // which may be attacking something of equal value. Other captures were already there and do not pay for this one.
+  const opened = square => chess.attackers(square, move.color).some(from => from === move.to || !attacked[square]?.includes(from));
+  return enemyPieces(chess).some(to => VALUE[chess.get(to).type] - gained >= 2 && chess.attackers(to, enemy).some(from => {
+    const taken = capture(chess, from, to);
+    if (!taken) return false;
+    const reply = Math.max(exchange(chess, to), ...enemyPieces(chess).filter(square => square !== to && opened(square)).map(square => exchange(chess, square)));
+    chess.undo();
+    return VALUE[taken.captured] - reply - gained >= 2;
+  }));
 }
 
 function threatensMate(move) {
@@ -94,10 +105,15 @@ const threat = move => (move.sacrifice ??= isSacrifice(move)) ? 'sacrifice'
 
 function isTricky(move, prev, bestUci) {
   const forward = move.color === 'w' ? move.to[1] >= move.from[1] : move.to[1] <= move.from[1];
-  if (!forward || isRecapture(move, prev)) return false;
+  if (!forward || move.piece === 'k' || isRecapture(move, prev)) return false;
   const kind = threat(move);
   return kind !== null && kind !== threat(new Chess(move.before).move(bestUci));
 }
+
+// Had a mate in three or less, and either lost it while still winning or made it much longer.
+const slowsMate = (before, after) => Math.abs(before.mate) <= 3 && after.win === undefined
+  && (after.mate === undefined ? Math.sign(after.cp) === Math.sign(before.mate)
+    : after.mate * before.mate > 0 && Math.abs(after.mate) >= Math.abs(before.mate) + 3);
 
 const isRecapture = (move, prev) => Boolean(move.captured && prev?.captured && move.to === prev.to);
 
@@ -112,8 +128,8 @@ export function bookLength(moves, openings) {
   return { n, name };
 }
 
-/** Label one move. `before`/`after` are {score, second, best} evaluations. */
-export function review(move, prev, before, after, rating, inBook) {
+/** Label one move. `before`/`after` are {score, second, best} evaluations; `prevLoss` is what the opponent just gave away. */
+export function review(move, prev, before, after, rating, inBook, prevLoss) {
   const mine = score => (move.color === 'w' ? whiteWin(score, rating) : 1 - whiteWin(score, rating));
   const was = mine(before.score), now = mine(after.score);
   const isBest = move.lan === before.best;
@@ -127,9 +143,13 @@ export function review(move, prev, before, after, rating, inBook) {
     // Cut-offs up to "mistake" are Chess.com's published ones, except good/inaccuracy for beginners. The rest are our own, tuned on eight reviewed games.
     // shortcut: those games were all played near 700, retune the `beginner` numbers when stronger games are added
     const beginner = rating < 1200;
-    if (loss < 0.05 && now >= 0.45 && other < 0.9 && (move.sacrifice ??= isSacrifice(move))) return 'brilliant';
+    // A king step that leaves a piece hanging is nearly always an escape, not a sacrifice.
+    if (loss < 0.05 && now >= 0.45 && other < 0.85 && (move.piece !== 'k' || move.san.startsWith('O')) && (move.sacrifice ??= isSacrifice(move))) return 'brilliant';
+    // Punishing a big mistake turns the game around, which Chess.com also counts as great.
+    if (loss === 0 && was >= 0.4 && prevLoss >= 0.28) return 'great';
     const onlyMoveGap = beginner ? 0.08 : 0.15;
     if (isBest && !move.san.endsWith('#') && was >= 0.4 && other < 0.7 && was - other >= onlyMoveGap && !isRecapture(move, prev)) return 'great';
+    if (!isBest && slowsMate(before.score, after.score)) return 'miss';
     if (loss === 0) return 'best';
     if (loss < 0.02) return 'excellent';
     // Let a clear advantage slip, but the game is still close.
