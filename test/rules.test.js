@@ -27,6 +27,8 @@ test('sacrifices are real material offers, not trades', () => {
   // Ruy Lopez exchange: bishop for knight.
   assert.ok(!isSacrifice(mv('r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4', 'Bxc6')));
   assert.ok(!isSacrifice(mv(START, 'e4')));
+  // Bd5 can be taken by the f6 knight, but that knight is pinned to the queen.
+  assert.ok(!isSacrifice(mv('1rbqr1k1/5pbp/2n2np1/1p4B1/p7/1BNP1N1P/PPP2PP1/R2Q1RK1 w - - 0 18', 'Bd5')));
 });
 
 test('brilliant needs a sound sacrifice in a game that is not already won', () => {

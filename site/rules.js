@@ -39,11 +39,13 @@ export function whiteWin(score, rating) {
 
 const VALUE = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 100 };
 
+const captures = chess => chess.moves({ verbose: true }).filter(m => m.captured);
+
 // Material the side to move wins by capturing on `square`, if both sides trade sensibly.
 function exchange(chess, square) {
-  const captures = chess.moves({ verbose: true }).filter(m => m.to === square && m.captured);
-  if (!captures.length) return 0;
-  const m = captures.reduce((a, b) => (VALUE[b.piece] < VALUE[a.piece] ? b : a));
+  const takes = captures(chess).filter(m => m.to === square);
+  if (!takes.length) return 0;
+  const m = takes.reduce((a, b) => (VALUE[b.piece] < VALUE[a.piece] ? b : a));
   chess.move(m);
   const gain = VALUE[m.captured] - exchange(chess, square);
   chess.undo();
@@ -52,8 +54,17 @@ function exchange(chess, square) {
 
 export function isSacrifice(move) {
   const chess = new Chess(move.after);
-  const targets = new Set(chess.moves({ verbose: true }).filter(m => m.captured).map(m => m.to));
-  const lost = Math.max(0, ...[...targets].map(sq => exchange(chess, sq)));
+  // Count replies that the capture itself opens up, not just recaptures: a pinned piece may leave its queen hanging.
+  const lost = Math.max(0, ...captures(chess).map(m => {
+    chess.move(m);
+    const replies = captures(chess);
+    chess.undo();
+    const opened = replies.filter(c => c.to === m.to || !chess.attackers(c.to, move.color).includes(c.from));
+    chess.move(m);
+    const reply = Math.max(0, ...[...new Set(opened.map(c => c.to))].map(square => exchange(chess, square)));
+    chess.undo();
+    return VALUE[m.captured] - reply;
+  }));
   const gained = (move.captured ? VALUE[move.captured] : 0) + (move.promotion ? VALUE[move.promotion] - 1 : 0);
   return lost - gained >= 2;
 }
