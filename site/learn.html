@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1c2430">
+<title>Learn openings · Move Check</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="vendor/chessground.base.css">
+<link rel="stylesheet" href="vendor/chessground.cburnett.css">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "chess.js": "./vendor/chess.js" } }</script>
+<script type="module" src="learn.js"></script>
+</head>
+<body>
+<header>
+  <a id="home" href="./">Move Check</a>
+  <nav class="tabs" aria-label="Sections"><a href="./">Review games</a><a href="learn.html" aria-current="page">Learn openings</a></nav>
+</header>
+<p id="error" role="alert" hidden></p>
+
+<main id="list" hidden>
+  <p class="dim">Pick an opening, read the ideas while you step through a line, then play it from memory.</p>
+  <h2>Playing White</h2>
+  <ul id="white" class="list openings"></ul>
+  <h2>Playing Black</h2>
+  <ul id="black" class="list openings"></ul>
+</main>
+
+<main id="lesson" hidden>
+  <div id="toolbar"><a class="button" href="#">← All openings</a></div>
+  <div id="play">
+    <h1 id="name"></h1>
+    <p id="summary"></p>
+    <div id="lines-tabs" role="group" aria-label="Lines"></div>
+    <div id="board-row"><div id="board"></div></div>
+    <p id="comment" aria-live="polite"></p>
+    <nav id="steps" aria-label="Moves">
+      <button type="button" data-go="first" aria-label="First move">⏮</button>
+      <button type="button" data-go="prev" aria-label="Previous move">◀</button>
+      <button type="button" data-go="next" aria-label="Next move">▶</button>
+      <button type="button" data-go="last" aria-label="Last move">⏭</button>
+    </nav>
+    <div class="row" id="practice-row">
+      <button type="button" id="practice">Play it from memory</button>
+      <button type="button" id="show" hidden>Show the move</button>
+    </div>
+  </div>
+  <div id="notes">
+    <section><h2 id="line-name"></h2><p id="line-idea"></p><div id="line-moves"></div></section>
+    <section><h2>Your main ideas</h2><ul id="ideas"></ul></section>
+    <section><h2>What your opponent wants</h2><ul id="opponent"></ul></section>
+    <section><h2>Pawns and pieces</h2><p id="structure"></p></section>
+    <p><a id="more" target="_blank" rel="noopener">Read more on Wikipedia</a></p>
+  </div>
+</main>
+
+<footer>
+  Not affiliated with or endorsed by Chess.com. Free software under the <a href="vendor/LICENSE-GPL-3.0.txt">GPL</a>.
+  Uses <a href="https://github.com/lichess-org/chessground">Chessground</a>, <a href="https://github.com/jhlywa/chess.js">chess.js</a>
+  and <a href="https://github.com/lichess-org/chess-openings">Lichess openings</a>.
+</footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
 [hidden] { display: none !important; }
 body { margin: 0 auto; max-width: 1080px; padding: 0 12px 24px; background: var(--bg); color: var(--text); font: 16px/1.45 system-ui, sans-serif; }
 header { padding: 8px 0; }
-#home { background: none; border: 0; padding: 8px 0; color: var(--accent); font-size: 20px; font-weight: 700; }
+#home { text-decoration: none; background: none; border: 0; padding: 8px 0; color: var(--accent); font-size: 20px; font-weight: 700; }
 h2 { font-size: 18px; margin: 0 0 8px; }
 button, input, textarea { font: inherit; color: inherit; border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; background: var(--panel); }
 button { cursor: pointer; }
@@ -75,3 +75,21 @@ a { color: var(--accent); }
 .cg-wrap coords.ranks { left: 2px; top: 1px; }
 .cg-wrap coords.ranks coord { transform: none; }
 .cg-wrap coords.files { left: 0; bottom: -2px; text-align: right; text-transform: none; padding-right: 2px; }
+
+.tabs { border-bottom: 1px solid var(--line); }
+.tabs a { padding: 10px 14px; color: var(--dim); text-decoration: none; border-bottom: 3px solid transparent; }
+.tabs a[aria-current] { color: var(--text); border-color: var(--accent); font-weight: 600; }
+a.button { display: block; color: inherit; text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; background: var(--panel); }
+.openings { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 8px; margin-bottom: 28px; }
+.openings li { margin: 0; }
+.openings a { flex: 1; }
+#lesson h1 { font-size: 22px; margin: 4px 0; }
+#lines-tabs { display: flex; overflow-x: auto; gap: 6px; margin-bottom: 10px; }
+#lines-tabs button { flex: none; padding: 8px 10px; font-size: 14px; }
+#lines-tabs [aria-pressed="true"] { border-color: var(--accent); background: #35445a; }
+#practice-row { margin-top: 8px; }
+#practice-row button { flex: 1; }
+#practice { background: var(--accent); border-color: var(--accent); color: #1c2430; font-weight: 600; }
+#notes ul { padding-left: 20px; }
+#lesson #line-moves { display: flex; flex-wrap: wrap; }
+@media (min-width: 860px) { #lines-tabs { flex-wrap: wrap; } #lesson { display: grid; grid-template-columns: minmax(0, 580px) minmax(0, 1fr); gap: 0 24px; align-items: start; } }

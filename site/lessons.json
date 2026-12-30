@@ -1,0 +1,1910 @@
+[
+ {
+  "id": "italian-game",
+  "name": "Italian Game",
+  "side": "white",
+  "level": "beginner",
+  "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4",
+  "summary": "The Italian Game develops your bishop early to hit the weak f7 square and prepare quick castling. It leads to open, active middlegames with easy piece development and flexible plans.",
+  "ideas": [
+   "Castle kingside early so your king stays safe while your rooks enter the game.",
+   "Build a strong center with c3 and d4 once your pieces are ready.",
+   "Aim your light-squared bishop at f7 to tie down Black's defenders.",
+   "Swing the b1-knight to d2, f1, and g3 to join a slow kingside attack."
+  ],
+  "opponent": [
+   "Mirror your setup with Bc5 and fight for the center with d6 or d5.",
+   "Play Nf6 early to counterattack the e4 pawn and spark sharp tactics."
+  ],
+  "structure": "White often plays c3 and d3 before choosing between a quiet game or a central d4 push. Your knights belong on f3 and d2, while rooks target the e-file and d-file.",
+  "lines": [
+   {
+    "name": "Giuoco Piano (Giuoco Pianissimo)",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d3 d6 O-O a6 Re1 Ba7 Nbd2 O-O",
+    "idea": "This is the most played modern Italian line, keeping pawns solid instead of opening the center right away. From here White plays Nf1, Ng3, or Bb3 while preparing a later d4 push. The goal is slow maneuvering and steady kingside pressure.",
+    "notes": {
+     "5": "Develops actively and targets the weak f7 pawn.",
+     "7": "Prepares a central d4 push and clears a retreat for Bc4.",
+     "9": "Defends e4 solidly and keeps tension for a quiet game.",
+     "12": "Gives Black's bishop an escape square on a7.",
+     "15": "Supports e4 and prepares the knight route to f1 and g3."
+    }
+   },
+   {
+    "name": "Two Knights Defense (Knight Attack)",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Na5 Bb5+ c6 dxc6 bxc6 Be2 h6",
+    "idea": "White attacks f7 right away, forcing Black to sacrifice a pawn for fast activity. After 8... h6 White drops the knight back to f3 or h3 and holds an extra pawn. White then aims to consolidate, castle safely, and fight off Black's bishop pair.",
+    "notes": {
+     "6": "Ignores f7 to strike back at White's e4 pawn.",
+     "7": "Teams up with Bc4 to threaten the weak f7 square.",
+     "8": "Blocks the bishop's diagonal and demands tactical accuracy.",
+     "10": "Chases the bishop instead of allowing the Fried Liver Attack.",
+     "15": "Retreats safely while keeping the extra pawn."
+    }
+   },
+   {
+    "name": "Giuoco Piano (Center Attack)",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Bd2 Bxd2+ Nbxd2 d5",
+    "idea": "White breaks open the center immediately to punish Black's bishop on c5. After trades, Black replies with d5 to avoid being squeezed by White's pawn duo. From here White takes on d5 and gets active pieces in return for an isolated pawn on d4.",
+    "notes": {
+     "9": "Attacks both the center and Black's bishop on c5.",
+     "11": "Builds a strong central pair of pawns.",
+     "12": "Checks the king to keep White's center under pressure.",
+     "13": "Trades bishops safely to avoid Nc3 tricks.",
+     "16": "Fights back against White's center before White gets too comfortable."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Nd4 Nxe5 Qg5",
+    "idea": "The e5 pawn is bait: Black's queen hits both the knight on e5 and the g2 pawn. If White grabs again with 5. Nxf7, 5... Qxg2 wins for Black. Castling or 4. Nxd4 is the calm answer to 3... Nd4.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Italian_Game"
+ },
+ {
+  "id": "ruy-lopez",
+  "name": "Ruy Lopez",
+  "side": "white",
+  "level": "intermediate",
+  "moves": "1. e4 e5 2. Nf3 Nc6 3. Bb5",
+  "summary": "The Ruy Lopez puts early pressure on Black's c6 knight, which defends the e5 pawn. It creates rich, long strategic battles over space, center control, and piece placement.",
+  "ideas": [
+   "Use the b5 bishop to pressure c6 and indirectly fight for the e5 square.",
+   "Castle quickly and place a rook on e1 to defend e4 firmly.",
+   "Prepare c3 and d4 to claim strong central space.",
+   "Reroute your b1-knight along d2, f1, and g3 or e3 for middlegame pressure."
+  ],
+  "opponent": [
+   "Kick the bishop with a6 and b5 to gain queenside space and counterplay.",
+   "Challenge e4 immediately with Nf6 or stay solid in closed setups."
+  ],
+  "structure": "White usually plays c3, d4, and h3 while keeping pawns strong in the center. The bishop tucks back to b3 or c2, waiting to blast open diagonals.",
+  "lines": [
+   {
+    "name": "Morphy Defense (Closed)",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3",
+    "idea": "This classical main line defines the modern Ruy Lopez, where both sides develop calmly before launching plans. The move h3 stops Bg4 and prepares d4 cleanly. From here Black chooses setups like Na5, Bb7, or Nb8 while White builds central space.",
+    "notes": {
+     "6": "Questions the bishop and prepares future queenside expansion.",
+     "7": "Keeps tension on the knight and holds the long diagonal.",
+     "9": "Safeguards the king before worrying about the e4 pawn.",
+     "11": "Protects e4 so Bxc6 and Nxe5 become real threats.",
+     "15": "Prepares d4 and builds a retreat square for the bishop.",
+     "17": "Stops Bg4 so White can push d4 smoothly."
+    }
+   },
+   {
+    "name": "Berlin Defense (Endgame)",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 d4 Nd6 Bxc6 dxc6 dxe5 Nf5 Qxd8+ Kxd8",
+    "idea": "Black welcomes a queenless middlegame with a damaged pawn structure in return for the bishop pair. White enjoys a four-on-three kingside pawn majority and long-term endgame chances. White's plan is Nc3, h3, and Bf4 or Rd1 to activate every piece.",
+    "notes": {
+     "6": "Attacks e4 right away instead of playing a6.",
+     "8": "Snatches the e4 pawn while central lines are still open.",
+     "9": "Opens the center against Black's uncastled king.",
+     "11": "Doubles Black's c-pawns after dxc6.",
+     "15": "Trades queens so Black's king cannot castle."
+    }
+   },
+   {
+    "name": "Exchange Variation",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Bxc6 dxc6 O-O f6 d4 exd4 Nxd4 c5 Nb3 Qxd1 Rxd1",
+    "idea": "White trades off the strong bishop right away to give Black doubled c-pawns permanently. The plan is to trade pieces and reach a pawn endgame where White's kingside majority wins. Black fights back with active bishops and open diagonals.",
+    "notes": {
+     "7": "Creates doubled c-pawns on Black's queenside.",
+     "9": "Safeguards the king before pushing d4.",
+     "10": "Defends e5 solidly while giving the king a safe plan.",
+     "11": "Strikes the center immediately to simplify into a better endgame.",
+     "15": "Hits the c5 pawn and invites a queen trade."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 d4 b5 Bb3 Nxd4 Nxd4 exd4 Qxd4 c5 Qd5 Be6 Qc6+ Bd7 Qd5 c4",
+    "idea": "White falls into the classic Noah's Ark Trap after grabbing on d4. Black's pawn push to c4 traps the b3 bishop with no escape.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Ruy_Lopez"
+ },
+ {
+  "id": "scotch-game",
+  "name": "Scotch Game",
+  "side": "white",
+  "level": "beginner",
+  "moves": "1. e4 e5 2. Nf3 Nc6 3. d4",
+  "summary": "The Scotch Game blasts open the center on move three instead of maneuvering slowly with a bishop. It leads to lively, tactical positions where pieces develop fast and open lines matter.",
+  "ideas": [
+   "Strike d4 early to clear the center and take space from Black.",
+   "Black has to give up the strong point on e5 right away with ...exd4.",
+   "Develop bishops actively and castle quickly to keep the king safe.",
+   "Push e5 against Black's knight when it lands on f6 to gain space."
+  ],
+  "opponent": [
+   "Counterattack e4 immediately with Nf6 to stir up sharp play.",
+   "Target the centered knight on d4 using Bc5 and Qf6."
+  ],
+  "structure": "Open center lines appear immediately after exd4 Nxd4. White often keeps a pawn on e4 or pushes to e5, while Black accepts doubled c-pawns in many main lines.",
+  "lines": [
+   {
+    "name": "Mieses Variation",
+    "moves": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nxc6 bxc6 e5 Qe7 Qe2 Nd5 c4 Ba6",
+    "idea": "This is the main testing line revived by top grandmasters, mixing space with sharp tactics. White drives the knight away and plays c4 to dominate the center while Black pins the c4 pawn against the queen. From here White plays b3 or Nd2 to untangle and keep extra space.",
+    "notes": {
+     "8": "Attacks White's e4 pawn right away.",
+     "9": "Trades knights and doubles Black's pawns after bxc6.",
+     "11": "Gains space by kicking Black's knight.",
+     "12": "Pins the e5 pawn so Black's knight does not have to move yet.",
+     "15": "Attacks the d5 knight and grabs even more central room."
+    }
+   },
+   {
+    "name": "Classical Variation",
+    "moves": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 c3 Nge7 Bc4 Ne5 Be2 Qg6",
+    "idea": "Black piles three pieces onto White's d4 knight, forcing solid defense with c3. White keeps the knight strong and prepares to castle calmly while Black grabs counterplay against e4 and g2. White usually plays O-O or f4 next to protect the kingside and regain the initiative.",
+    "notes": {
+     "8": "Develops quickly and puts a second attacker on d4.",
+     "9": "Defends the knight while developing smoothly.",
+     "10": "Adds a third attacker onto the d4 knight.",
+     "11": "Firmly supports d4 so White keeps the center stable.",
+     "16": "Double-attacks e4 and g2 to test White's coordination."
+    }
+   },
+   {
+    "name": "Steinitz Variation",
+    "moves": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Qh4 Nc3 Bb4 Be2 Qxe4 Nb5 Bxc3+ bxc3 Kd8",
+    "idea": "Black grabs the e4 pawn with an early queen sortie, leaving the king stuck in the middle. White gladly gives up the pawn for a roaring lead in development and open attacking files. White castles next and uses the bishop pair to blast open Black's uncastled king.",
+    "notes": {
+     "8": "Brings the queen out early to hit the e4 pawn.",
+     "9": "Develops while defending e4 indirectly with tactical threats.",
+     "11": "Sacrifices e4 to finish development fast.",
+     "13": "Threatens Nxc7+ forking the king and rook.",
+     "16": "Stops the fork at the cost of castling rights."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Bc4 Bxd4",
+    "idea": "Moving the bishop to c4 leaves the d4 knight underprotected against two attackers. Black simply takes the free knight because recapturing with the queen walks into Nxd4.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Scotch_Game"
+ },
+ {
+  "id": "vienna-game",
+  "name": "Vienna Game",
+  "side": "white",
+  "level": "beginner",
+  "moves": "1. e4 e5 2. Nc3",
+  "summary": "The Vienna Game protects e4 with a knight first, keeping your f-pawn ready to charge forward. It lets you play either a solid positional game or launch a sharp gambit attack.",
+  "ideas": [
+   "Delay Nf3 so the f2-f4 break remains open for an early attack.",
+   "Control the d5 and e4 squares firmly using the c3 knight.",
+   "Develop Bc4 actively to target f7 alongside your knights and queen.",
+   "Use early Qh5 threats whenever Black grabs pawns carelessly."
+  ],
+  "opponent": [
+   "Strike back in the center with d5 if White pushes f4.",
+   "Develop calmly with Nc6 or Nf6 and aim for quick castling."
+  ],
+  "structure": "White often plays f4 or d3 alongside Bc4, keeping the center flexible. Once the f-file opens, rooks castled kingside join fast attacks.",
+  "lines": [
+   {
+    "name": "Vienna Gambit (Falkbeer Variation)",
+    "moves": "e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Nf3 Be7 d4 O-O Bd3 f5",
+    "idea": "This is the sharpest and most popular test of the Vienna, where White attacks on the f-file while Black strikes back centrally. White gives up the f-pawn for a strong pawn on e5 and an open f-file. From here White can take on f6 or castle and put pressure on the e4 knight.",
+    "notes": {
+     "4": "Develops actively and attacks e4 right away.",
+     "5": "Challenges e5 while keeping the f-file open.",
+     "6": "Best central counterpunch instead of accepting the pawn.",
+     "7": "Opens the f-file and drives Black's knight forward.",
+     "13": "Develops with tempo by eyeing the strong knight on e4."
+    }
+   },
+   {
+    "name": "Stanley Variation (Frankenstein-Dracula)",
+    "moves": "e4 e5 Nc3 Nf6 Bc4 Nxe4 Qh5 Nd6 Bb3 Nc6 Nb5 g6 Qf3 f5 Qd5 Qe7",
+    "idea": "When Black snatches e4, White jumps out with Qh5 creating immediate checkmate threats on f7. The position becomes wild as both sides race for checks and material. White normally captures Nxc7+ next to win the rook and leave Black scrambling.",
+    "notes": {
+     "5": "Develops actively and aims straight at f7.",
+     "6": "Grabs a pawn using the classic center fork trick.",
+     "7": "Threatens mate on f7 and also attacks e5.",
+     "8": "Stops checkmate and hits the c4 bishop at once.",
+     "11": "Targets both d6 and the weak c7 square."
+    }
+   },
+   {
+    "name": "Max Lange Defense (Quiet Vienna)",
+    "moves": "e4 e5 Nc3 Nc6 Bc4 Nf6 d3 Bb4 Nf3 d5 exd5 Nxd5 Bd2 Bxc3 bxc3 O-O",
+    "idea": "Against 2... Nc6, White can keep things simple with Bc4 and d3 before developing Nf3. Black breaks centrally with d5 to equalize, leading to a balanced open game. White gets the bishop pair and plays O-O and Re1 to pressure e5.",
+    "notes": {
+     "4": "Solidly mirrors White's knight development.",
+     "7": "Defends e4 and opens the dark-squared bishop's diagonal.",
+     "8": "Pins the c3 knight to threaten the e4 pawn.",
+     "10": "Challenges White's center before White castles.",
+     "15": "Recaptures toward the center and keeps both bishops."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "e4 e5 Nc3 Nf6 f4 exf4 e5",
+    "idea": "Taking the pawn lets White push to e5 at once. Black's knight has no good square and usually goes all the way back to g8, so 3... d5 is the better reply.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Vienna_Game"
+ },
+ {
+  "id": "kings-gambit",
+  "name": "King's Gambit",
+  "side": "white",
+  "level": "intermediate",
+  "moves": "1. e4 e5 2. f4",
+  "summary": "The King's Gambit offers an early pawn sacrifice to pull Black's e-pawn out of the center and open the f-file. It leads to daring, fast-paced tactical games full of attack and risk.",
+  "ideas": [
+   "Build a strong center with d4 once Black's e5 pawn is deflected.",
+   "Open the f-file early so your castled rook slams into f7.",
+   "Develop knights and bishops rapidly while Black's pieces lag behind.",
+   "Stay alert for Black's ...Qh4+ check along the weakened h4-e1 diagonal."
+  ],
+  "opponent": [
+   "Accept the pawn and cling to it with g5 to slow White's attack.",
+   "Decline the gambit with d5 to counterattack White's exposed king."
+  ],
+  "structure": "White gives up the f-pawn to gain central pawns on e4 and d4 and an open f-file. Because the king's side is looser, fast piece activity matters more than safety.",
+  "lines": [
+   {
+    "name": "Kieseritzky Gambit",
+    "moves": "e4 e5 f4 exf4 Nf3 g5 h4 g4 Ne5 Nf6 d4 d6 Nd3 Nxe4 Bxf4",
+    "idea": "This is the historic main line of the King's Gambit Accepted, attacking Black's kingside pawn chain immediately. After trades in the center, both sides stand open with lively piece play. White plays Nc3, Qd2, and O-O-O or Be2 to keep attacking.",
+    "notes": {
+     "4": "Accepts the pawn sacrifice and opens the center.",
+     "5": "Develops while stopping Black's queen from checking on h4.",
+     "7": "Breaks up Black's pawn chain defending f4.",
+     "9": "Plants the knight aggressively instead of sacrificing it on g5.",
+     "15": "Wins back the gambit pawn with active development."
+    }
+   },
+   {
+    "name": "Falkbeer Countergambit",
+    "moves": "e4 e5 f4 d5 exd5 e4 d3 Nf6 dxe4 Nxe4 Nf3 Bc5 Qe2 Bf5 Nc3",
+    "idea": "Black ignores the f4 pawn and strikes back right in the center, fighting for initiative. White attacks the pinned knight on e4 with Qe2 and Nc3. Play stays razor-sharp, with both kings watching open central files closely.",
+    "notes": {
+     "4": "Declines the gambit and hits e4 immediately.",
+     "5": "Best reply, keeping clear of the nasty 3... Qh4+ check.",
+     "6": "Cramps White's development and fights for control of f3.",
+     "12": "Aims directly at the weak f2 square.",
+     "13": "Pins the e4 knight against Black's king."
+    }
+   },
+   {
+    "name": "Bishop's Gambit",
+    "moves": "e4 e5 f4 exf4 Bc4 Qh4+ Kf1 d6 Nf3 Qh5 d4 g5 h4 h6 Nc3",
+    "idea": "White plays Bc4 instead of Nf3, actually inviting Black's queen out to h4. After Kf1, White gains time later by chasing the queen around with Nf3. White builds a big center with d4 and Nc3, aiming to open lines fast.",
+    "notes": {
+     "5": "Develops actively toward f7 and dares Black to check.",
+     "6": "Disrupts castling right away but exposes the queen.",
+     "7": "Sidesteps safely, preparing Nf3 to gain tempo.",
+     "9": "Kicks the queen back while developing a piece.",
+     "11": "Claims central space and frees the dark-squared bishop."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 e5 f4 d5 fxe5 Qh4+",
+    "idea": "Taking on e5 opens the diagonal to the white king. After 4. g3 Qxe4+ Black also hits the rook on h1, and 4. Ke2 leaves the king stranded, so take on d5 instead.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/King%27s_Gambit"
+ },
+ {
+  "id": "four-knights-game",
+  "name": "Four Knights Game",
+  "side": "white",
+  "level": "beginner",
+  "moves": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6",
+  "summary": "The Four Knights Game develops all four knights early following classic opening rules. It gives solid, balanced positions that beginners find easy to learn and play safely.",
+  "ideas": [
+   "Finish kingside development fast and castle before chasing tactics.",
+   "Choose Bb5 for calm positional pressure or d4 for immediate action.",
+   "Use Bg5 to pin Black's knight and fight for central control.",
+   "Avoid allowing Nxe4 followed by d5 forks along the center."
+  ],
+  "opponent": [
+   "Copy your moves symmetrically to keep the game calm and equal.",
+   "Jump in with Nd4 or strike d5 early to break the symmetry."
+  ],
+  "structure": "Positions often stay symmetrical with pawns on e4 and d3 against e5 and d6. Doubled c-pawns are common after bishop-for-knight trades, giving open files and bishop pair chances.",
+  "lines": [
+   {
+    "name": "Spanish Variation (Double Ruy Lopez)",
+    "moves": "e4 e5 Nf3 Nc6 Nc3 Nf6 Bb5 Bb4 O-O O-O d3 d6 Bg5 Bxc3 bxc3",
+    "idea": "This is the most common main line, echoing the Ruy Lopez with both knights already out. White allows doubled c-pawns in exchange for the bishop pair and an extra pawn guarding d4. White plans to unpin, maneuver calmly, and push d4 or f4 later.",
+    "notes": {
+     "7": "Puts pressure on c6 while keeping development rapid.",
+     "8": "Mirrors White's pin and readies quick castling.",
+     "11": "Defends e4 solidly and frees the c1 bishop.",
+     "13": "Pins the f6 knight to create lasting pressure.",
+     "15": "Accepts doubled pawns to strengthen central control and open b-file."
+    }
+   },
+   {
+    "name": "Scotch Variation",
+    "moves": "e4 e5 Nf3 Nc6 Nc3 Nf6 d4 exd4 Nxd4 Bb4 Nxc6 bxc6 Bd3 d5 exd5 cxd5",
+    "idea": "White cracks open the center right away to avoid slow, drawish mirroring. After trades on c6, Black's c-pawns are split, though Black gets central space with d5. From here White castles and targets Black's hanging pawns on c6 and d5.",
+    "notes": {
+     "7": "Breaks symmetry immediately by challenging the e5 pawn.",
+     "10": "Pins c3 so Black attacks White's e4 pawn.",
+     "11": "Shatters Black's queenside pawn structure.",
+     "13": "Develops actively while firmly guarding e4.",
+     "16": "Maintains a center pawn duo at the cost of weak squares."
+    }
+   },
+   {
+    "name": "Rubinstein Variation",
+    "moves": "e4 e5 Nf3 Nc6 Nc3 Nf6 Bb5 Nd4 Nxd4 exd4 e5 dxc3 exf6 Qxf6 dxc3",
+    "idea": "Black hops into d4 early to disrupt White's peaceful setup. White trades off and launches e5, leading to rapid exchanges and open files. The position is fairly equal, with White aiming to develop fast with Be3 or Bd3 and castle safely.",
+    "notes": {
+     "8": "Breaks symmetry early by attacking Bb5.",
+     "9": "Accepts the trade to keep lines simple.",
+     "11": "Counterattacks the f6 knight instead of retreating c3.",
+     "13": "Simplifies into an open middlegame.",
+     "15": "Opens the d-file and clears a path for the dark bishop."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "e4 e5 Nf3 Nc6 Nc3 Nf6 Bb5 Nd4 Nxd4 exd4 e5 dxc3 exf6 cxd2+ Bxd2 Qxf6 O-O Be7 Bc3",
+    "idea": "Black grabs one pawn too many in the Rubinstein Variation. White is fully developed, and the bishop on c3 chases the queen while also aiming at g7.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Four_Knights_Game"
+ },
+ {
+  "id": "bishops-opening",
+  "name": "Bishop's Opening",
+  "side": "white",
+  "level": "beginner",
+  "moves": "1. e4 e5 2. Bc4",
+  "summary": "The Bishop's Opening develops your bishop immediately to target f7 before moving any knights. It keeps your f-pawn free and often reaches active Italian or Vienna positions without early theory traps.",
+  "ideas": [
+   "Target f7 right away with your light-squared bishop.",
+   "Keep your f-pawn unblocked so f2-f4 remains a sharp option.",
+   "Choose d3 for solid play or d4 for fast open gambits.",
+   "Stay flexible and transpose to comfortable Italian or Vienna setups."
+  ],
+  "opponent": [
+   "Bring out Nf6 early to hit the undefended e4 pawn.",
+   "Copy with Bc5 to fight over the same central diagonals."
+  ],
+  "structure": "White normally supports e4 with d3 and Nc3, or pushes c3 and d4 to claim the center. Piece activity stays high with bishops pointed straight at the kingside.",
+  "lines": [
+   {
+    "name": "Berlin Defense (Vienna Hybrid)",
+    "moves": "e4 e5 Bc4 Nf6 d3 Nc6 Nc3 Bb4 Nf3 d5 exd5 Nxd5 Bd2 Bxc3 bxc3",
+    "idea": "This is the most common modern path, calmly sidestepping tactical gambits by blending the Bishop's Opening with the Vienna. White gives up straight pawn symmetry for the bishop pair and active play. After castling, White targets Black's center with Re1 and d4.",
+    "notes": {
+     "4": "Attacks the undefended e4 pawn right away.",
+     "5": "Protects e4 calmly while opening the c1 bishop.",
+     "7": "Transposes smoothly into a solid Vienna Hybrid setup.",
+     "10": "Challenges White's center before castling.",
+     "13": "Breaks the pin safely and prepares to recapture smoothly."
+    }
+   },
+   {
+    "name": "Urusov Gambit",
+    "moves": "e4 e5 Bc4 Nf6 d4 exd4 Nf3 Nxe4 Qxd4 Nf6 Bg5 Be7 Nc3 Nc6 Qh4",
+    "idea": "White sacrifices a pawn in the center to develop at lightning speed and pin Black down. Black's king stays stuck in the middle while White's queen and bishops eye the kingside. White castles queenside next and swings rooks straight into the attack.",
+    "notes": {
+     "5": "Offers a central pawn to speed up piece activity.",
+     "7": "Invites Black to take e4 and open the e-file.",
+     "9": "Centralizes the queen while attacking the e4 knight.",
+     "11": "Pins the knight and speeds up development.",
+     "15": "Keeps heavy pressure along the kingside diagonals."
+    }
+   },
+   {
+    "name": "Classical Defense",
+    "moves": "e4 e5 Bc4 Bc5 c3 Nf6 d4 exd4 e5 d5 Bb5+ Bd7 Bxd7+ Nfxd7 cxd4 Bb4+",
+    "idea": "When Black mirrors Bc5, White pushes c3 and d4 to build a strong central pawn wedge. Black counters with d5, trading off bishops to keep the position active. White ends up with a sturdy center and easy Nc3 and O-O development.",
+    "notes": {
+     "4": "Matches White's bishop and targets the f2 square.",
+     "5": "Prepares the classic d4 central push.",
+     "9": "Hits the knight to seize space and tempo.",
+     "10": "Counterattacks White's bishop instead of moving the knight.",
+     "15": "Restores material and claims a strong center."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "e4 e5 Bc4 Bc5 Qh5 d6 Qxf7#",
+    "idea": "Defending e5 with d6 overlooks the direct mating threat on f7. White's queen and bishop team up for immediate checkmate.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Bishop%27s_Opening"
+ },
+ {
+  "id": "queens-gambit",
+  "name": "Queen's Gambit",
+  "side": "white",
+  "level": "beginner",
+  "moves": "1. d4 d5 2. c4",
+  "summary": "The Queen's Gambit offers your c-pawn to distract Black's d5 pawn and control the center. It leads to rich, classical chess where space, sound pawn structure, and steady pressure shine.",
+  "ideas": [
+   "Use c4 to lure Black away from the key d5 central square.",
+   "Control e4 and d5 with active knights on c3 and f3.",
+   "Develop smoothly and castle kingside while keeping pressure on c5 or d5.",
+   "Win back the c4 pawn easily if Black decides to accept."
+  ],
+  "opponent": [
+   "Hold the center solidly using e6 or c6 pawns.",
+   "Take on c4 briefly and strike back quickly with c5."
+  ],
+  "structure": "White normally holds strong central space with a pawn on d4 supported by e3 or e4. The queenside c-file often opens for rook pressure once pawns trade.",
+  "lines": [
+   {
+    "name": "Queen's Gambit Declined (Orthodox)",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Rc1 c6 Bd3 dxc4",
+    "idea": "This is the most trusted classical defense, keeping Black's center rock solid while White piles up space and pressure. The pin on f6 stops Black's pieces from moving freely. From here White recaptures Bxc4 and prepares either castling and central play or a minority attack.",
+    "notes": {
+     "4": "Declines the pawn and shields d5 solidly.",
+     "7": "Pins the f6 knight to keep pressure on d5.",
+     "12": "Supports c5 or e5 breaks later in the game.",
+     "13": "Aims down the future open c-file.",
+     "15": "Develops actively, keeping the threat of Bxc4 ready."
+    }
+   },
+   {
+    "name": "Slav Defense",
+    "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4 Bf5 e3 e6 Bxc4 Bb4 O-O",
+    "idea": "Black defends d5 with the c-pawn so the light-squared bishop escapes outside the pawn chain. White plays a4 to stop b5 before picking up c4 comfortably. White enjoys central space and prepares Qe2 followed by e4.",
+    "notes": {
+     "4": "Supports d5 without locking in Black's c8 bishop.",
+     "8": "Grabs the pawn once White's knight is on c3.",
+     "9": "Prevents Black from keeping c4 with b5.",
+     "10": "Develops Black's light-squared bishop outside the pawns.",
+     "13": "Wins back the pawn and improves the bishop."
+    }
+   },
+   {
+    "name": "Queen's Gambit Accepted",
+    "moves": "d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O a6 Qe2 b5 Bb3",
+    "idea": "Black captures c4 right away with no wish to cling to it forever, aiming instead for active piece play with c5 and b5. White takes central space comfortably while getting castled fast. White plans Rd1 and dxc5 or a4 to challenge Black's stretched queenside.",
+    "notes": {
+     "4": "Temporarily grabs the pawn to invite open play.",
+     "5": "Stops Black's early e5 break while developing smoothly.",
+     "7": "Opens the bishop to recapture on c4 cleanly.",
+     "10": "Hits White's center straight away.",
+     "14": "Gains queenside space and forces White's bishop back."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "d4 d5 c4 dxc4 e3 b5 a4 c6 axb5 cxb5 Qf3",
+    "idea": "Trying to guard the c4 pawn greedily weakens the long diagonal. White's queen drops onto f3 and wins material because the a8 rook is trapped.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Queen%27s_Gambit"
+ },
+ {
+  "id": "london-system",
+  "name": "London System",
+  "side": "white",
+  "level": "beginner",
+  "moves": "1. d4 d5 2. Nf3 Nf6 3. Bf4",
+  "summary": "The London System is a dependable setup that works nicely against almost anything Black plays. It builds a solid pawn triangle and focuses on simple plans instead of long theory memorization.",
+  "ideas": [
+   "Bring the dark-squared bishop to f4 before locking it inside with e3.",
+   "Form the sturdy c3-d4-e3 pawn pyramid to shield your center.",
+   "Plant a knight strongly on e5 backed up by f4 and d4 pawns.",
+   "Castle kingside smoothly or attack along the h-file after Bg3 hxg3."
+  ],
+  "opponent": [
+   "Challenge the center right away using c5 and pressure b2 with Qb6.",
+   "Offer a bishop trade on d6 to open lines or blunt White's attack."
+  ],
+  "structure": "White forms a solid central triangle with pawns on c3, d4, and e3. Knights land comfortably on d2 and f3, while the light bishop sits on d3 facing Black's kingside.",
+  "lines": [
+   {
+    "name": "Classical Setup (vs ...e6 and ...c5)",
+    "moves": "d4 d5 Nf3 Nf6 Bf4 e6 e3 c5 c3 Nc6 Nbd2 Bd6 Bg3 O-O Bd3",
+    "idea": "This is the most common London tabiya against Black's solid setup. White drops the bishop to g3 so Bxg3 opens the h-file for White's rook. From here White plays Ne5 or O-O and slowly prepares a kingside attack.",
+    "notes": {
+     "5": "Develops the dark-squared bishop outside the coming pawn chain.",
+     "7": "Starts forming the solid pyramid structure.",
+     "9": "Firmly anchors d4 against Black's c5 challenge.",
+     "13": "Invites a trade that opens White's h-file cleanly.",
+     "15": "Aims the light-squared bishop straight at Black's castled king."
+    }
+   },
+   {
+    "name": "Early ...c5 and ...Qb6",
+    "moves": "d4 d5 Nf3 Nf6 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2 Bf5 Qc1",
+    "idea": "Black pushes c5 early and hits the weak b2 pawn left behind by Bf4. White answers Qb3 calmly, keeping queens ready to trade or slide to c2. After 7... Bf5 White tucks back to c1 to dodge the classic b2 trap and stays completely solid.",
+    "notes": {
+     "10": "Targets the undefended b2 pawn immediately.",
+     "11": "Defends b2 and challenges Black's queen calmly.",
+     "12": "Gains queenside space while releasing central tension.",
+     "14": "Sets a famous trap targeting b2 if White grabs the bishop.",
+     "15": "Steps back safely instead of falling for Qxf5 Qxb2."
+    }
+   },
+   {
+    "name": "Symmetrical Setup (vs ...Bf5)",
+    "moves": "d4 d5 Nf3 Nf6 Bf4 Bf5 c4 e6 Nc3 c6 Qb3 Qb6 c5 Qxb3 axb3",
+    "idea": "When Black mirrors Bf5, White abandons quiet play and strikes with c4 right away. White's queen pressures b7, forcing Black to trade queens on b3. White wins the semi-open a-file and pressures queenside space in a comfortable endgame.",
+    "notes": {
+     "6": "Copies White's bishop placement smoothly.",
+     "7": "Punishes the lack of protection on b7 and d5.",
+     "11": "Double-attacks b7 and keeps pressure high.",
+     "13": "Forces a queen trade on White's terms.",
+     "15": "Opens the a-file straight toward Black's a7 pawn."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "d4 d5 Nf3 Nf6 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2 Bf5 Qxf5 Qxb2",
+    "idea": "Taking the bishop on f5 leaves the b2 square completely unguarded. Black's queen crashes through to b2, winning the a1 rook and wrecking White's queenside.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/London_System"
+ },
+ {
+  "id": "catalan-opening",
+  "name": "Catalan Opening",
+  "side": "white",
+  "level": "advanced",
+  "moves": "1. d4 Nf6 2. c4 e6 3. g3",
+  "summary": "The Catalan blends Queen's Gambit central space with a powerful fianchettoed bishop on g2. It builds quiet, squeezing positional pressure down the long light-squared diagonal.",
+  "ideas": [
+   "Fire up the g2 bishop to dominate the h1-a8 diagonal.",
+   "Stay calm if Black grabs c4 because long-term pressure wins it back.",
+   "Use Qc2 or Qa4+ to recover c4 smoothly while attacking queenside pawns.",
+   "Prepare e4 later once Black's center loosens up."
+  ],
+  "opponent": [
+   "Take on c4 and either return it for quick development or defend it stubbornly.",
+   "Play solidly with d5, c6, and Be7 to blunt the g2 bishop."
+  ],
+  "structure": "White puts pawns on d4, c4, and g3 with a monster bishop sitting on g2. Queenside lines open often, giving White's rooks and bishop combined pressure on c6, b7, and a8.",
+  "lines": [
+   {
+    "name": "Open Catalan (5. Nf3)",
+    "moves": "d4 Nf6 c4 e6 g3 d5 Bg2 dxc4 Nf3 Be7 O-O O-O Qc2 a6 Qxc4",
+    "idea": "This is the main testing line where Black takes c4 first but gives White huge control over the long diagonal. White regains the pawn comfortably with Qc2 and Qxc4. From here Black pushes b5 while White prepares central play with Bf4 or a4.",
+    "notes": {
+     "8": "Opens the h1-a8 diagonal while grabbing a pawn.",
+     "9": "Develops smoothly without rushing to win c4 back.",
+     "11": "Safeguards the king before starting queenside action.",
+     "13": "Prepares Qxc4 while eyeing the e4 square.",
+     "15": "Recaptures the pawn with active pieces."
+    }
+   },
+   {
+    "name": "Closed Catalan",
+    "moves": "d4 Nf6 c4 e6 g3 d5 Bg2 Be7 Nf3 O-O O-O Nbd7 Qc2 c6 Nbd2",
+    "idea": "Black refuses to take c4 and builds a sturdy wall on d5 and c6. White stays patient with Nbd2 and prepares either e4 or b3 and Bb2. The game turns into a rich strategic fight where White tries to pry open the long diagonal.",
+    "notes": {
+     "8": "Develops calmly without giving up the center.",
+     "12": "Reinforces e5 and prepares future c6 or c5 moves.",
+     "14": "Blunts White's strong g2 bishop.",
+     "15": "Supports e4 and avoids blocking the c-file."
+    }
+   },
+   {
+    "name": "Bb4+ Check Line",
+    "moves": "d4 Nf6 c4 e6 g3 d5 Bg2 Bb4+ Bd2 Be7 Nf3 O-O O-O c6 Qc2",
+    "idea": "Black tosses in Bb4+ to slightly disrupt White's setup before tucking the bishop safely back to e7. White blocks with Bd2 and continues building normal Catalan pressure. White plays Rd1, Bf4, or b3 next to squeeze Black gently.",
+    "notes": {
+     "8": "Checks the king to draw a White piece onto d2.",
+     "9": "Keeps piece flexibility and avoids Nd2 getting pinned.",
+     "10": "Retreats safely once White's bishop lands on d2.",
+     "15": "Connects rooks and prepares either Bf4 or Rd1."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "d4 Nf6 c4 e6 g3 d5 Bg2 dxc4 Nf3 b5 Ne5",
+    "idea": "Holding the c4 pawn with ...b5 opens the long diagonal. The knight jump to e5 uncovers the g2 bishop against the a8 rook, and Black has to find an accurate defense.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Catalan_Opening"
+ },
+ {
+  "id": "english-opening",
+  "name": "English Opening",
+  "side": "white",
+  "level": "intermediate",
+  "moves": "1. c4",
+  "summary": "The English Opening attacks the center from the side, controlling d5 before committing your center pawns. It gives rich positional games and keeps many smart transpositions ready.",
+  "ideas": [
+   "Fight over the d5 square using c4, Nc3, and a fianchettoed Bg2.",
+   "Keep your d-pawn and e-pawn flexible until Black declares a setup.",
+   "Expand smoothly on the queenside using Rb1 and b4.",
+   "Look to enter favorable Queen's Gambit or reversed Sicilian structures."
+  ],
+  "opponent": [
+   "Claim space quickly in the center with e5 and play like a Sicilian.",
+   "Mirror your flank setup symmetrically using c5 and g6."
+  ],
+  "structure": "White normally puts the light-squared bishop on g2 alongside pawns on c4, d3, and g3. Knights support d5 from c3 and f3, while the rook on b1 pushes b4.",
+  "lines": [
+   {
+    "name": "Reversed Sicilian (Four Knights)",
+    "moves": "c4 e5 Nc3 Nf6 Nf3 Nc6 g3 Bb4 Bg2 O-O O-O e4 Ng5 Bxc3 bxc3",
+    "idea": "This is the sharpest main line against e5, resembling a Sicilian with an extra tempo. Black pushes e4 to grab space and trades off c3, leaving White doubled pawns but strong bishops. White attacks e4 next with Re1 or f3 while holding open diagonals.",
+    "notes": {
+     "2": "Claims center space and creates a reversed Sicilian.",
+     "7": "Prepares Bg2 to pressure d5 and e4.",
+     "8": "Pins the c3 knight to prepare active play.",
+     "12": "Chases White's knight away to win central space.",
+     "15": "Captures toward the center and keeps the bishop pair."
+    }
+   },
+   {
+    "name": "Symmetrical Variation",
+    "moves": "c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 Nf3 Nf6 O-O O-O d4 cxd4 Nxd4",
+    "idea": "Black copies White's entire flank setup, leading to balanced maneuvering battles. White breaks symmetry first with d4, forcing trades that open the center. White stays slightly more active and plays Nc2, e4, or Be3 to keep pressure.",
+    "notes": {
+     "2": "Mirrors White's flank control over the center.",
+     "7": "Claims the long h1-a8 diagonal.",
+     "13": "Breaks the copycat game before Black gets comfortable.",
+     "15": "Centralizes the knight and eyes c6 closely."
+    }
+   },
+   {
+    "name": "Closed English (Reversed Closed Sicilian)",
+    "moves": "c4 e5 Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6 Nf3 Nf6 O-O O-O Rb1",
+    "idea": "This calm system lets both sides develop solidly without early trades. White prepares Rb1 and b4 to launch a queenside pawn storm while Black eyes f5 on the kingside. It teaches clear wing attacks and calm planning.",
+    "notes": {
+     "4": "Controls d4 while keeping Black's setup flexible.",
+     "9": "Solidly supports c4 and keeps the center closed.",
+     "11": "Develops easily without blocking the f-pawn options forever.",
+     "15": "Prepares the thematic b4 queenside pawn push."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "c4 e5 Nc3 Nf6 Nf3 e4 Ng5 Qe7 Qc2",
+    "idea": "Black pushed the pawn to e4 too early. White attacks it with the g5 knight, the c3 knight and the queen, and Black cannot defend it enough times.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/English_Opening"
+ },
+ {
+  "id": "reti-opening",
+  "name": "Reti Opening",
+  "side": "white",
+  "level": "intermediate",
+  "moves": "1. Nf3 d5 2. c4",
+  "summary": "The Reti Opening controls the center with pieces first and attacks d5 from the side with c4. It leads to flexible hypermodern battles where you undermine Black's center instead of blocking it early.",
+  "ideas": [
+   "Let Black build a pawn center first, then chip away at it from the flanks.",
+   "Put your light-squared bishop on g2 to fire straight across the board.",
+   "Use d3 or b3 setups so every piece finds a great diagonal.",
+   "Recover the c4 pawn quickly with Na3 or Qa4 if Black takes it."
+  ],
+  "opponent": [
+   "Hold d5 solidly using c6 or e6 to head into Slav or Catalan lines.",
+   "Push d4 to seize central space in reversed Benoni style."
+  ],
+  "structure": "White often fianchettoes one or both bishops, keeping center pawns back on d3 and e3. Once Black pushes d4, White hits the pawn with e3 exd4.",
+  "lines": [
+   {
+    "name": "Solid Setup (2... c6)",
+    "moves": "Nf3 d5 c4 c6 g3 Nf6 Bg2 Bf5 O-O e6 d3 h6 Nc3 Be7 Qb3",
+    "idea": "This is the most common solid meeting, where Black protects d5 like a Slav while getting the c8 bishop out. White plays d3, O-O, and Qb3 to put nagging pressure on b7 and d5. White keeps flexibility for later e4 or cxd5 plans.",
+    "notes": {
+     "4": "Supports d5 solidly without trapping the light bishop.",
+     "7": "Targets d5 and opens easy castling.",
+     "8": "Escapes the pawn chain before e6 locks it in.",
+     "11": "Stops Ne4 and prepares e4 later.",
+     "15": "Puts direct pressure onto the weakened b7 square."
+    }
+   },
+   {
+    "name": "Advance Variation (2... d4)",
+    "moves": "Nf3 d5 c4 d4 g3 Nc6 Bg2 e5 O-O Nf6 d3 a5 e3 Be7 exd4 exd4",
+    "idea": "Black pushes ahead aggressively to gain space like a Benoni with colors flipped. White undermines the d4 pawn using e3, leaving an open e-file for rooks. From here White plays Re1, Bg5, or Nbd2 to attack d4 and pressure Black's center.",
+    "notes": {
+     "4": "Claims space immediately instead of letting White trade.",
+     "8": "Builds a bold central pawn pair.",
+     "11": "Keeps things solid and stops e4.",
+     "13": "Chips right into the base of Black's d4 pawn.",
+     "16": "Opens the e-file while fixing the central structure."
+    }
+   },
+   {
+    "name": "Reti Gambit Accepted (2... dxc4)",
+    "moves": "Nf3 d5 c4 dxc4 Na3 c5 Nxc4 Nc6 g3 Nf6 Bg2 e6 O-O Be7 b3",
+    "idea": "Black takes the c4 pawn, though White regains it easily via Na3 and Nxc4. White builds a clean double fianchetto setup with Bg2 and Bb2. The knight on c4 controls key central squares while Black struggles to challenge White's active bishops.",
+    "notes": {
+     "4": "Gives up d5 in exchange for an early pawn.",
+     "5": "Heads directly to c4 to scoop up the pawn.",
+     "7": "Lands on a strong outpost attacking e5 and b6.",
+     "15": "Prepares Bb2 for a strong pair of fianchettoed bishops."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "Nf3 d5 c4 dxc4 e3 b5 a4 c6 axb5 cxb5 Ne5 a6 Qf3",
+    "idea": "Guarding the c4 pawn greedily weakens the h1-a8 diagonal fatally. After 6. Ne5 and 7. Qf3, White double-attacks checkmate on f7 and the a8 rook.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/R%C3%A9ti_Opening"
+ },
+ {
+  "id": "kings-indian-attack",
+  "name": "King's Indian Attack",
+  "side": "white",
+  "level": "intermediate",
+  "moves": "1. Nf3 d5 2. g3",
+  "summary": "The King's Indian Attack is a universal setup that puts your pieces on safe squares against almost any Black defense. It turns into a closed maneuvering game where White launches a patient kingside attack.",
+  "ideas": [
+   "Complete the standard setup with Bg2, O-O, d3, and Nbd2 first.",
+   "Break with e4 and often push e5 to lock the center and win kingside space.",
+   "Swing the d2-knight along f1-h2 or f1-e3 to support a king attack.",
+   "Advance h4 and h5 once the center locks up."
+  ],
+  "opponent": [
+   "Expand on the queenside with c5, Nc6, and b5 to create counterplay.",
+   "Take central space with d5, e5, and solid bishop development."
+  ],
+  "structure": "White arranges pawns on d3, e4, and g3 with a safe fianchettoed Bg2. After e4-e5, Black plays on the queenside while White storms toward the kingside.",
+  "lines": [
+   {
+    "name": "Against ...c5 and ...Nc6",
+    "moves": "Nf3 d5 g3 c5 Bg2 Nc6 O-O Nf6 d3 e6 Nbd2 Be7 e4 O-O Re1",
+    "idea": "This is the classic KIA main line where both sides reach harmony fast. White defends e4 solidly with Re1 and prepares e5 once Black commits a rook or knight. After e5, White brings Nf1-h2 or Bf4 to build a strong kingside attack.",
+    "notes": {
+     "5": "Places the bishop on its key attacking diagonal.",
+     "9": "Prepares the central e4 break without rushing.",
+     "11": "Supports e4 and clears a classic reroute path to f1.",
+     "13": "The key thematic push that opens active play.",
+     "15": "Backs up e4 and steps into the future half-open e-file."
+    }
+   },
+   {
+    "name": "Against ...c6 and ...Bf5",
+    "moves": "Nf3 d5 g3 Nf6 Bg2 c6 O-O Bf5 d3 e6 Nbd2 h6 Qe1 Be7 e4",
+    "idea": "Against Black's London-like wall, White prepares e4 cleanly with Qe1 so the bishop on f5 gets kicked back. After e4 dxe4 dxe4 Bh7, White controls great central space. White plans Qe2, Nc4, or b3 to fight across the whole board.",
+    "notes": {
+     "6": "Blunts the g2 bishop and sets up a solid structure.",
+     "8": "Escapes the pawn chain early.",
+     "13": "Supports the e4 push without blocking the other pieces.",
+     "15": "Attacks the f5 bishop right away with gain of tempo."
+    }
+   },
+   {
+    "name": "Double Fianchetto (vs ...g6)",
+    "moves": "Nf3 d5 g3 Nf6 Bg2 g6 O-O Bg7 d3 O-O Nbd2 c5 e4 Nc6 Re1",
+    "idea": "When Black also fianchettoes kingside, both sides battle cleanly for central control. White keeps e4 defended by Re1 and waits to see if Black pushes e5 or d4. From here White can play c3 to blunt Bg7 and prepare exd5 or a4.",
+    "notes": {
+     "6": "Prepares a solid mirrored fianchetto defense.",
+     "9": "Sets up e4 while staying very flexible.",
+     "12": "Starts staking out queenside space.",
+     "13": "Claims central ground before Black locks things down.",
+     "15": "Maintains tension and defends e4 cleanly."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "Nf3 d5 g3 c5 Bg2 Nc6 O-O e5 d3 Nf6 Nbd2 h6 e4 d4 Nc4 b5 Ncxe5",
+    "idea": "Kicking the knight with b5 drops the central e5 pawn right away. It was attacked twice by White's knights and only guarded once by Nc6.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/King%27s_Indian_Attack"
+ },
+ {
+  "id": "evans-gambit",
+  "name": "Evans Gambit",
+  "side": "white",
+  "level": "intermediate",
+  "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4",
+  "summary": "The Evans Gambit gives up the b-pawn to deflect Black's bishop and build a fast central steamroller with c3 and d4. It creates bold, attacking games full of tempo and open lines.",
+  "ideas": [
+   "Lure Black's bishop off the c5 diagonal to gain time with c3 and d4.",
+   "Castle kingside early and race to blast open the center with d4.",
+   "Use Qb3 and Ba3 to keep Black's king stuck in the middle.",
+   "Keep trading only when your attack grows stronger."
+  ],
+  "opponent": [
+   "Take the pawn, retreat to a5 or e7, and return material later to consolidate.",
+   "Decline with Bb6 to dodge tactical chaos and play steadily."
+  ],
+  "structure": "White gives up a wing pawn to build a big center with c3 and d4. Once d4 opens lines, bishops point straight at Black's f7 square and uncastled king.",
+  "lines": [
+   {
+    "name": "Accepted (5... Ba5 Main Line)",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O d6 cxd4 Bb6",
+    "idea": "This is the main line, where White trades the b-pawn for fast central control and a huge lead in development. After 8... Bb6, White still holds strong space and active bishops. White plays Nc3, Bb2, or d5 to keep pressing Black's center.",
+    "notes": {
+     "7": "Offers a pawn to distract Bc5 and speed up c3-d4.",
+     "9": "Attacks the bishop with tempo while preparing d4.",
+     "10": "Pins the c3 pawn so it stays slightly tied down.",
+     "11": "Immediately blasts open the center while Black's king lags.",
+     "15": "Establishes a strong central pawn duo."
+    }
+   },
+   {
+    "name": "Accepted (5... Be7)",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Be7 d4 Na5 Be2 exd4 Qxd4",
+    "idea": "Black retreats calmly to e7 to dodge tactical tricks around f7. White charges forward with d4 and Qxd4, attacking g7 and controlling key central squares. White plans O-O, Bf4, and c4 to keep Black cramped despite the extra pawn.",
+    "notes": {
+     "10": "Safe retreat avoiding most tactical sacrifices on f7.",
+     "11": "Claims full control of the center right away.",
+     "12": "Attacks White's active c4 bishop.",
+     "13": "Keeps the bishop alive to stay aggressive.",
+     "15": "Centralizes the queen while eyeing the weak g7 pawn."
+    }
+   },
+   {
+    "name": "Declined (4... Bb6)",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6 a4 a6 O-O d6 c3 Nf6 d3",
+    "idea": "Black declines the pawn sacrifice to avoid White's roaring attack. White gains free space on the queenside with b4 and a4 before turning back into a calm Italian setup. White keeps extra queenside room and prepares Nbd2 or Re1.",
+    "notes": {
+     "8": "Refuses the gambit pawn to keep positions solid.",
+     "9": "Threatens a5 to trap or harass the b6 bishop.",
+     "10": "Gives Black's bishop a clean escape to a7.",
+     "13": "Transitions smoothly into sturdy Italian planning.",
+     "15": "Defends e4 solidly while finishing development."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Bc5 d4 exd4 O-O dxc3 Bxf7+ Kxf7 Qd5+",
+    "idea": "Grabbing another pawn on c3 forgets about king safety. White gives up the bishop on f7, then the queen check on d5 wins the bishop on c5 back with a safer king.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Evans_Gambit"
+ },
+ {
+  "id": "trompowsky-attack",
+  "name": "Trompowsky Attack",
+  "side": "white",
+  "level": "intermediate",
+  "moves": "1. d4 Nf6 2. Bg5",
+  "summary": "The Trompowsky Attack sidesteps deep Indian Defense theory by challenging Black's knight on move two. It creates unusual, imbalanced battles where structure and piece plans decide the game.",
+  "ideas": [
+   "Threaten Bxf6 to double Black's pawns when it helps your structure.",
+   "Pull back cleanly to f4 against Ne4, then push f3 to chase it away.",
+   "Build a wide center with e4 whenever Black plays softly.",
+   "Dodge memorized Nimzo-Indian and King's Indian lines right away."
+  ],
+  "opponent": [
+   "Jump right into e4 to challenge the bishop immediately.",
+   "Play solidly with d5 or e6 to guard f6 without structural damage."
+  ],
+  "structure": "If White takes on f6, Black gets doubled f-pawns while White keeps a healthier pawn skeleton. Against Ne4, White kicks the knight back using f3 and pushes d5 or e4 for central space.",
+  "lines": [
+   {
+    "name": "Main Line (2... Ne4)",
+    "moves": "d4 Nf6 Bg5 Ne4 Bf4 c5 f3 Qa5+ c3 Nf6 d5 d6 e4 g6 Qd2",
+    "idea": "This is the most tested main line, where Black forces the bishop back and attacks with c5 and Qa5+. White defends steadily with c3 and claims strong space via d5 and e4. From here White plays c4 or Na3 and completes development calmly.",
+    "notes": {
+     "4": "Attacks the g5 bishop straight away.",
+     "5": "Safe retreat staying active on the h2-b8 diagonal.",
+     "7": "Kicks the knight back while preparing e4.",
+     "8": "Checks White to disrupt smooth development.",
+     "11": "Gains space and cramps Black's b8 knight."
+    }
+   },
+   {
+    "name": "Solid Defense (2... d5)",
+    "moves": "d4 Nf6 Bg5 d5 Bxf6 exf6 e3 c6 c4 dxc4 Bxc4 Bd6 Nc3 O-O Nf3",
+    "idea": "White trades off the bishop right away to give Black doubled f-pawns. Black gets the bishop pair as compensation, while White keeps a cleaner endgame pawn structure. White plays O-O, Qc2, and prepares central or queenside expansion.",
+    "notes": {
+     "4": "Stakes a claim in the center immediately.",
+     "5": "Saddles Black with doubled f-pawns permanently.",
+     "6": "Opens the bishop and avoids wrecking kingside shelter.",
+     "9": "Challenges d5 while preparing Bxc4.",
+     "11": "Develops smoothly with strong control of d5."
+    }
+   },
+   {
+    "name": "Classical Defense (2... e6)",
+    "moves": "d4 Nf6 Bg5 e6 e4 h6 Bxf6 Qxf6 Nc3 d6 Qd2 g6 f4 Bg7 Nf3",
+    "idea": "Black avoids doubled pawns by covering f6 with the queen, letting White grab a huge center with e4 and f4. White gets easy attacking development and prepares O-O-O or e5. Black aims to undermine White's center later using c5 or e5.",
+    "notes": {
+     "4": "Prepares Qxf6 to keep pawns completely clean.",
+     "5": "Claims a big center while Black delays striking d5.",
+     "6": "Forces White to decide about the g5 bishop.",
+     "9": "Develops while keeping center pawns protected.",
+     "13": "Expands aggressively with central and kingside space."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "d4 Nf6 Bg5 c6 e3 Qa5+",
+    "idea": "The natural 3. e3 loses a bishop. The queen checks on a5 and attacks g5 at the same time, and e3 has cut off the way home.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Trompowsky_Attack"
+ },
+ {
+  "id": "sicilian-najdorf",
+  "name": "Sicilian Najdorf",
+  "side": "black",
+  "level": "advanced",
+  "moves": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6",
+  "summary": "The Najdorf is a sharp, counterattacking reply to 1. e4 that uses a quiet pawn move to keep White guessing. It leads to rich, unbalanced games where both sides often attack on opposite wings.",
+  "ideas": [
+   "Play ...e5 or ...e6 depending on how White sets up.",
+   "Stop White pieces from jumping to the b5 square.",
+   "Expand on the queenside with ...b5 and pressure the c-file.",
+   "Keep flexible piece setups so you can fight back fast."
+  ],
+  "opponent": [
+   "Castle queenside and push g4 and h4 toward your king.",
+   "Use knights and bishops to attack the d5 and f5 squares."
+  ],
+  "structure": "White gets more center space and often aims for d5. Black keeps an extra center pawn on d6 or e5, uses the open c-file for rooks, and puts bishops on e6 or e7.",
+  "lines": [
+   {
+    "name": "English Attack",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be3 e5 Nb3 Be6 f3 Be7 Qd2 O-O",
+    "idea": "This is White's most popular modern try against the Najdorf. White prepares long castling and a kingside pawn storm with g4 and h4. Black finishes development calmly and aims to counter with ...b5, ...Nbd7, and ...d5.",
+    "notes": {
+     "11": "Prepares Qd2 and long castling for a kingside attack.",
+     "12": "Claims center space and kicks the knight off d4.",
+     "13": "Moves away from the pawn and guards the queenside.",
+     "15": "Stops ...Ng4 and gets ready to push g4 later.",
+     "18": "Tucks the king away while getting ready for ...b5."
+    }
+   },
+   {
+    "name": "Old Main Line (6. Bg5)",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bg5 e6 f4 Be7 Qf3 Qc7 O-O-O Nbd7",
+    "idea": "White plays for a direct kingside attack with f4 and quick queenside castling. Black answers solidly with ...e6 and ...Be7 instead of grabbing pawns. From here, Black plans ...b5 and ...Bb7 to hit White's king and center.",
+    "notes": {
+     "11": "Pins the f6 knight and prepares a fast attack.",
+     "12": "Solidly blocks the diagonal and opens the dark bishop.",
+     "13": "Takes space and threatens e5 against the knight.",
+     "16": "Supports the center and lines up on the c-file.",
+     "18": "Develops safely while preparing ...b5 and ...Bb7."
+    }
+   },
+   {
+    "name": "Opocensky Variation (6. Be2)",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7 O-O O-O Be3 Be6",
+    "idea": "White skips the wild attacks and plays a calm, positional game. Both sides castle short and fight for control over key squares like d5. Black plans ...Nbd7, ...b5, and a careful rook move to c8.",
+    "notes": {
+     "11": "Chooses safe castling and steady positional play.",
+     "12": "Fights for space right away and pushes the knight back.",
+     "15": "Gets the king safe early without wild pawn storms.",
+     "18": "Develops the bishop and watches the c4 and d5 squares."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bg5 e6 f4 Qb6 a3 Qxb2 Na4",
+    "idea": "Taking the b2 pawn after 8. a3 walks straight into a queen trap. The knight attacks the queen while White's rook and pawns cut off every escape square.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Sicilian_Defence,_Najdorf_Variation"
+ },
+ {
+  "id": "sicilian-dragon",
+  "name": "Sicilian Dragon",
+  "side": "black",
+  "level": "advanced",
+  "moves": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6",
+  "summary": "The Dragon sends Black's dark-squared bishop to g7 to fire down the long diagonal. It creates fierce, tactical games where both kings are often under direct attack.",
+  "ideas": [
+   "Place the dark-squared bishop on g7 to control the center.",
+   "Put a rook on c8 and attack White's queenside.",
+   "Use the ...Ne5 jump to target the c4 square.",
+   "Watch the h-file carefully and counterattack before White arrives."
+  ],
+  "opponent": [
+   "Trade off the strong g7 bishop with Be3, Qd2, and Bh6.",
+   "Castle queenside and push the h-pawn to open your king."
+  ],
+  "structure": "Black keeps pawns on d6, e7, f7, g6, and h7, forming a sloped wall for the g7 bishop. Rooks belong on the c-file while knights eye c4 and e5.",
+  "lines": [
+   {
+    "name": "Yugoslav Attack (9. Bc4)",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 f3 O-O Qd2 Nc6 Bc4 Bd7 O-O-O Rc8",
+    "idea": "This is the sharpest and most tested battle in the Dragon. White castles queenside and gets ready to run the h-pawn down the board. Black aims for fast counterplay with ...Ne5, ...Qa5, and pressure down the c-file.",
+    "notes": {
+     "11": "Starts the Yugoslav setup to trade the g7 bishop.",
+     "13": "Stops ...Ng4 and protects the e4 pawn solidly.",
+     "17": "Stops ...d5 and aims directly toward Black's f7 pawn.",
+     "18": "Develops the last minor piece and gets ready for ...Rc8.",
+     "20": "Lines up the rook directly against White's bishop and king."
+    }
+   },
+   {
+    "name": "Yugoslav Attack (9. O-O-O)",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 f3 O-O Qd2 Nc6 O-O-O d5 exd5 Nxd5",
+    "idea": "White castles early and skips Bc4 to attack faster. Because White left the c4 diagonal open, Black immediately strikes in the center with ...d5. Both sides get open lines and tactical chances around the kings.",
+    "notes": {
+     "17": "Saves a move and rushes the king to the queenside.",
+     "18": "Opens the center right away since Bc4 is missing.",
+     "19": "Breaks open the e-file and challenges the knight.",
+     "20": "Activates the g7 bishop and pressures the c3 knight."
+    }
+   },
+   {
+    "name": "Classical Variation (6. Be2)",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be2 Bg7 O-O O-O Be3 Nc6 Nb3 Be6",
+    "idea": "White plays a calmer setup with short castling instead of a pawn storm. Play revolves around central squares, piece activity, and smooth development. Black aims for ...d5 later or pressure along the c-file with ...Rc8.",
+    "notes": {
+     "11": "Goes for solid short castling rather than a wild attack.",
+     "14": "Brings the king to safety early and clears the back rank.",
+     "17": "Steps off d4 so Black cannot easily trade on d4.",
+     "18": "Develops the bishop and prepares ...d5 or ...Rc8."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Ng4 Bb5+",
+    "idea": "Jumping to g4 too early allows a painful check on b5. If Black blocks with ...Bd7, White takes the knight on g4 for free, and ...Nc6 lets White win a rook for a bishop after Nxc6 bxc6 Bxc6+.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Sicilian_Defence,_Dragon_Variation"
+ },
+ {
+  "id": "sicilian-sveshnikov",
+  "name": "Sicilian Sveshnikov",
+  "side": "black",
+  "level": "advanced",
+  "moves": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5",
+  "summary": "The Sveshnikov immediately kicks White's center knight with ...e5. Black accepts a weak d5 square and a backward d6 pawn in exchange for very active pieces and strong counterplay.",
+  "ideas": [
+   "Drive White's knight back and push ...a6 and ...b5 for space.",
+   "Fight actively with the ...f5 pawn break when safe.",
+   "Use the bishop pair or strong activity to balance d5 weaknesses.",
+   "Bring the queen's rook to the center once lines open."
+  ],
+  "opponent": [
+   "Plant a knight permanently on the weak d5 square.",
+   "Attack the backward d6 pawn and control the light squares."
+  ],
+  "structure": "Black ends up with pawns on d6 and e5, leaving a hole on d5 that White often fills with a knight. Black compensates with space on the kingside via ...f5 or active bishops.",
+  "lines": [
+   {
+    "name": "Main Line (9. Bxf6 gxf6)",
+    "moves": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6 Bg5 a6 Na3 b5 Bxf6 gxf6 Nd5 f5",
+    "idea": "This is the most famous and fighting line of the Sveshnikov. Black accepts doubled f-pawns so the queen does not get kicked with tempo. Immediately pushing ...f5 attacks White's center and opens lines for the bishops.",
+    "notes": {
+     "11": "Heads for d6 while forcing Black to weaken d5.",
+     "14": "Forces the knight to the rim on a3.",
+     "16": "Gains queenside space and threatens to fork knights with ...b4.",
+     "18": "Avoids losing time with the queen and keeps the f5 break.",
+     "20": "Strikes at White's e4 pawn to create active counterplay."
+    }
+   },
+   {
+    "name": "Main Line (9. Nd5)",
+    "moves": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6 Bg5 a6 Na3 b5 Nd5 Be7 Bxf6 Bxf6",
+    "idea": "White puts the knight on d5 right away before trading on f6. Black responds with ...Be7 to keep a cleaner pawn structure without doubled f-pawns. White usually follows with c3 to bring the a3 knight back via c2.",
+    "notes": {
+     "15": "Stays out of the way for now, planning to return via c2.",
+     "17": "Takes the dream outpost immediately before trading bishops.",
+     "18": "Prepares to recapture with the bishop instead of pawns.",
+     "20": "Keeps the kingside pawns neat and watches the long diagonal."
+    }
+   },
+   {
+    "name": "Positional Line (7. Nd5)",
+    "moves": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6 Nd5 Nxd5 exd5 Nb8 c4 Be7",
+    "idea": "Instead of pinning with Bg5, White swaps straight onto the d5 square. This leads to a slower, positional struggle where White gets a queenside pawn majority. Black tucks the knight back and prepares ...O-O and ...f5.",
+    "notes": {
+     "13": "Avoids the wild 7. Bg5 tactics for a calmer game.",
+     "14": "Removes the outpost knight at the cost of closing d5.",
+     "16": "Plans to redevelop the knight safely to d7.",
+     "17": "Backs up d5 and builds a strong queenside pawn chain."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6 Bg5 a6 Na3 b5 Bxf6 Qxf6 Nd5",
+    "idea": "Recapturing with the queen walks into a strong tempo attack by the knight. White hits the queen and threatens Nc7+ to fork the king and rook on a8.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Sicilian_Defence,_Sveshnikov_Variation"
+ },
+ {
+  "id": "french-defense",
+  "name": "French Defense",
+  "side": "black",
+  "level": "intermediate",
+  "moves": "1. e4 e6 2. d4 d5",
+  "summary": "The French builds a tough central pawn wall right away with ...e6 and ...d5. It gives solid, fighting games where Black attacks the base of White's pawn chain on d4.",
+  "ideas": [
+   "Hit White's center quickly with the ...c5 pawn break.",
+   "Pressure the d4 pawn with a knight on c6 and queen on b6.",
+   "Use the ...f6 break later if White keeps a pawn on e5.",
+   "Find a good job for the c8 bishop, often via d7 or trade."
+  ],
+  "opponent": [
+   "Push e5 to gain kingside space and cramp your pieces.",
+   "Build a kingside attack while your c8 bishop is stuck behind pawns."
+  ],
+  "structure": "When White pushes e5, pawns lock on d4/e5 versus d5/e6. Black's c8 bishop is often blocked at first, so Black plays ...c5, ...Nc6, and ...Qb6 to open lines.",
+  "lines": [
+   {
+    "name": "Advance Variation",
+    "moves": "e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 a3 c4 Nbd2 Na5",
+    "idea": "White locks the center early to claim space on the kingside. Black reacts by attacking d4 right away with ...c5, ...Nc6, and ...Qb6. After ...c4, Black clamps down on the light squares and plans ...Bd7 and ...O-O-O.",
+    "notes": {
+     "5": "Takes space immediately and restricts Black's g8 knight.",
+     "6": "Attacks the base of White's pawn chain on d4.",
+     "10": "Adds another attacker to d4 and pressures b2.",
+     "11": "Stops ...Nb4 and prepares queenside expansion with b4.",
+     "12": "Fixes White's b-pawn and takes away the b3 square."
+    }
+   },
+   {
+    "name": "Winawer Variation",
+    "moves": "e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Nf3 Bd7 a4 Qa5",
+    "idea": "The Winawer is Black's sharpest try against 3. Nc3. Black gives up the dark-squared bishop to double White's c-pawns. Then Black attacks those weak pawns with ...c5, ...Qa5, and ...Nbc6.",
+    "notes": {
+     "6": "Pins the c3 knight to threaten taking e4 or doubling pawns.",
+     "10": "Hands White the bishop pair to ruin the queenside pawns.",
+     "12": "Develops flexibly without blocking the f-pawn break.",
+     "16": "Targets both the a4 and c3 pawns right away."
+    }
+   },
+   {
+    "name": "Tarrasch Variation",
+    "moves": "e4 e6 d4 d5 Nd2 Nf6 e5 Nfd7 Bd3 c5 c3 Nc6 Ne2 cxd4 cxd4 f6",
+    "idea": "White puts the knight on d2 to avoid the Winawer pin and keep c3 open for a pawn. Black plays the Closed Tarrasch setup, pushing ...c5 and ...f6 to break down White's center. Both sides get balanced tactical play.",
+    "notes": {
+     "5": "Sidesteps the ...Bb4 pin and prepares c3 to guard d4.",
+     "8": "Retreats smoothly while eyeing future ...c5 and ...f6 breaks.",
+     "11": "Locks up support for the center pawn on d4.",
+     "16": "Strikes directly at White's e5 spearhead."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 cxd4 cxd4 Nxd4 Nxd4 Qxd4 Bb5+",
+    "idea": "Grabbing the d4 pawn looks free, but it loses Black's queen. White's bishop check on b5 discovers a winning attack on the queen on d4.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/French_Defence"
+ },
+ {
+  "id": "caro-kann-defense",
+  "name": "Caro-Kann Defense",
+  "side": "black",
+  "level": "beginner",
+  "moves": "1. e4 c6 2. d4 d5",
+  "summary": "The Caro-Kann uses ...c6 to prepare ...d5 while keeping the light-squared bishop free to come out. It offers rock-solid pawn structure and easy middlegame plans.",
+  "ideas": [
+   "Bring the light-squared bishop out to f5 or g4 before playing ...e6.",
+   "Keep a solid pawn structure that shines in the endgame.",
+   "Challenge White's center with ...c5 when the time is right.",
+   "Develop pieces smoothly and castle safely."
+  ],
+  "opponent": [
+   "Push e5 to gain space and hunt your f5 bishop with h4 and g4.",
+   "Build pressure against your center with knights and bishops."
+  ],
+  "structure": "When pawns lock on e5/d4 versus d5/e6, Black's light-squared bishop sits happily outside the pawn chain. Black plays ...c5 to open the c-file later.",
+  "lines": [
+   {
+    "name": "Advance Variation",
+    "moves": "e4 c6 d4 d5 e5 Bf5 Nf3 e6 Be2 c5 O-O Nc6 c3 cxd4 cxd4 Nge7",
+    "idea": "White gains space right away with e5, similar to the French Advance. Because Black played ...c6 instead of ...e6 first, the bishop gets out to f5. Black then trades on d4 and develops quickly to put pressure on the d4 pawn.",
+    "notes": {
+     "5": "Claims center space and fights for kingside room.",
+     "6": "Solves the main problem by developing the bishop early.",
+     "10": "Starts attacking the d4 pawn chain base right away.",
+     "16": "Heads for c8 and b6 or for g6, and keeps the f5 bishop protected."
+    }
+   },
+   {
+    "name": "Classical Variation",
+    "moves": "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 Bg6 h4 h6 Nf3 Nd7 h5 Bh7",
+    "idea": "White defends e4 with a knight and trades cleanly in the center. Black calmly develops the bishop to f5 and drops it back to h7 after White pushes h4-h5. From there, Black plays ...e6, ...Ngf6, and ...Bd6 or ...Be7.",
+    "notes": {
+     "8": "Attacks the knight and frees the light-squared bishop.",
+     "11": "Threatens h5 to trap the bishop on g6.",
+     "12": "Gives the bishop a safe escape square on h7.",
+     "14": "Avoids doubled f-pawns by preparing ...Ngf6 safely."
+    }
+   },
+   {
+    "name": "Exchange Variation",
+    "moves": "e4 c6 d4 d5 exd5 cxd5 Bd3 Nc6 c3 Nf6 Bf4 Bg4 Nf3 e6 Nbd2 Bd6",
+    "idea": "White opens the center early to avoid heavy theory. The result is a calm, symmetrical pawn structure where both sides develop naturally. Black pins the knight with ...Bg4 and trades dark bishops with ...Bd6 to equalize easily.",
+    "notes": {
+     "6": "Keeps a clean central pawn and frees the c6 square.",
+     "12": "Develops actively with a pin on the f3 knight.",
+     "14": "Solidifies d5 and opens the diagonal for the dark bishop.",
+     "16": "Offers a trade of White's strong f4 bishop."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nd7 Qe2 Ngf6 Nd6#",
+    "idea": "Playing ...Ngf6 blindly falls for a famous smothered checkmate. The e7 pawn is pinned to the king by White's queen on e2, so it cannot capture the knight on d6.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Caro%E2%80%93Kann_Defence"
+ },
+ {
+  "id": "scandinavian-defense",
+  "name": "Scandinavian Defense",
+  "side": "black",
+  "level": "beginner",
+  "moves": "1. e4 d5",
+  "summary": "The Scandinavian challenges White's e4 pawn on move one. It offers simple, sturdy setups with less memorization than most replies to 1. e4.",
+  "ideas": [
+   "Set up a solid Caro-Kann pawn triangle with ...c6 and ...e6.",
+   "Develop the light-squared bishop to f5 or g4 before closing the chain.",
+   "Keep the queen safe while moving her only when forced.",
+   "Look to castle kingside or queenside based on White's attack."
+  ],
+  "opponent": [
+   "Develop with tempo by chasing your early queen around.",
+   "Grab extra space in the center with d4 and active minor pieces."
+  ],
+  "structure": "In queen-recapture lines, Black puts pawns on c6 and e6 to guard d5, with the bishop active on f5 or g4. White holds more center space early, but Black is very solid.",
+  "lines": [
+   {
+    "name": "Classical Variation (3... Qa5)",
+    "moves": "e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6",
+    "idea": "This is the most played Scandinavian main line. Black parks the queen on a5, where she eyes the center and stays active. Next, Black finishes development with ...Nbd7, ...Qc7, and safe castling.",
+    "notes": {
+     "6": "Keeps the queen active and pins the c3 knight loosely.",
+     "10": "Guards b5 and opens a retreat square on c7 for the queen.",
+     "12": "Develops the bishop outside the pawn chain right away.",
+     "14": "Locks up a very solid center before developing the dark bishop."
+    }
+   },
+   {
+    "name": "Modern Queen Retreat (3... Qd6)",
+    "moves": "e4 d5 exd5 Qxd5 Nc3 Qd6 d4 Nf6 Nf3 c6 Bc4 Bf5 O-O e6",
+    "idea": "Retreating to d6 avoids some of the tricky tactical ideas aimed at a5. Black prevents Bf4 cleanly and prepares ...Nbd7, ...Be7, and castling. The setup is compact, safe, and easy for club players to handle.",
+    "notes": {
+     "6": "Steps back safely while watching the d-file and f4 square.",
+     "10": "Stops Nb5 from harassing the queen on d6.",
+     "12": "Gets the light-squared bishop out before closing with ...e6.",
+     "14": "Builds a tough pawn shelter around the center."
+    }
+   },
+   {
+    "name": "Modern Knight Variation (2... Nf6)",
+    "moves": "e4 d5 exd5 Nf6 d4 Nxd5 Nf3 g6 Be2 Bg7 O-O O-O c4 Nb6",
+    "idea": "Instead of bringing the queen out early, Black develops a knight first. After retaking on d5, Black often fianchettos the dark bishop to pressure White's center. This avoids losing time with the queen and stays very dynamic.",
+    "notes": {
+     "4": "Develops a piece and invites White to play d4.",
+     "6": "Reclaims the pawn without exposing the queen.",
+     "8": "Prepares to pressure d4 from the long diagonal.",
+     "14": "Retreats cleanly while keeping an eye on c4 and d4."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 d5 exd5 Qxd5 Nc3 Qd6 d4 Nf6 Nb5 Qd5 Nxc7+",
+    "idea": "After Nb5 hits the queen on d6, stepping to d5 leaves the c7 square completely unguarded. White forks the king, queen, and rook in one move.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Scandinavian_Defense"
+ },
+ {
+  "id": "pirc-defense",
+  "name": "Pirc Defense",
+  "side": "black",
+  "level": "intermediate",
+  "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 g6",
+  "summary": "The Pirc is a flexible, counterattacking opening that lets White build a big pawn center first. Black fianchettos the dark bishop and plans to undermine White's center later.",
+  "ideas": [
+   "Fianchetto the dark bishop to g7 and castle kingside quickly.",
+   "Strike back at White's center with ...e5 or ...c5.",
+   "Use queenside space with ...c6 and ...b5 against slow setups.",
+   "Stay patient and counterattack once White overextends."
+  ],
+  "opponent": [
+   "Grab massive central space with f4 and a later e5 push.",
+   "Line up Be3 and Qd2 to trade your g7 bishop and attack the h-file."
+  ],
+  "structure": "White holds pawns on d4 and e4 (often f4 too). Black keeps a compact fianchetto shell on d6, e7, f7, g6, and h7, looking to open lines with ...c5 or ...e5.",
+  "lines": [
+   {
+    "name": "Classical Variation",
+    "moves": "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be2 O-O O-O c6 a4 Nbd7 h3 e5",
+    "idea": "White builds a classical center and castles calmly without wild attacks. Black answers flexibly with ...c6 and ...Nbd7 before challenging e4 with ...e5. This leads to strategic middlegames rich in maneuvering.",
+    "notes": {
+     "7": "Chooses sound development over the aggressive f4 push.",
+     "12": "Covers b5 and d5 and prepares ...b5 or ...e5.",
+     "13": "Clamps down on Black's queenside expansion.",
+     "16": "Finally fights back directly for a share of the center."
+    }
+   },
+   {
+    "name": "Austrian Attack",
+    "moves": "e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 O-O Bd3 Na6 O-O c5 d5 Nc7",
+    "idea": "The Austrian Attack is White's sharpest weapon against the Pirc. White puts three pawns across the center and prepares e5. Black counters immediately on the d4 square with ...c5 and keeps flexible knights.",
+    "notes": {
+     "7": "Takes big space and sets up a dangerous e5 push.",
+     "12": "Prepares ...c5 and avoids blocking the c-pawn.",
+     "14": "Hits White's center before e5 locks the position.",
+     "16": "Redirects the knight toward e8 or b5/d5 play."
+    }
+   },
+   {
+    "name": "150 Attack",
+    "moves": "e4 d6 d4 Nf6 Nc3 g6 Be3 Bg7 Qd2 c6 f3 b5 O-O-O Nbd7",
+    "idea": "White uses a Yugoslav-style plan with Be3, Qd2, and f3 to attack Black's king. Black skips early castling for a moment and starts a queenside counterattack with ...c6 and ...b5. Both sides race to reach the enemy king.",
+    "notes": {
+     "7": "Sets up Qd2 and Bh6 to challenge Black's g7 bishop.",
+     "9": "Links up with Be3 and clears the queenside for castling.",
+     "12": "Starts immediate queenside counterplay toward White's king.",
+     "14": "Develops solidly and watches the e5 square."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 d6 d4 Nf6 Nc3 g6 f4 Nbd7 e5 dxe5 fxe5",
+    "idea": "Playing ...Nbd7 before ...Bg7 blocks the f6 knight's retreat to d7. White's e5 push gains time and a lot of space.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Pirc_Defence"
+ },
+ {
+  "id": "alekhine-defense",
+  "name": "Alekhine Defense",
+  "side": "black",
+  "level": "intermediate",
+  "moves": "1. e4 Nf6 2. e5 Nd5",
+  "summary": "Alekhine's Defense provokes White's pawns forward right from move one. Black trusts that White's wide pawn center will turn into targets later.",
+  "ideas": [
+   "Strike White's extended center quickly with ...d6 and ...c5.",
+   "Trade pawns on e5 to expose White's d4 and c4 pawns.",
+   "Use pins like ...Bg4 and fianchettos to pile pressure on d4.",
+   "Keep active pieces so White's space advantage does not crush you."
+  ],
+  "opponent": [
+   "Push c4, d4, e5, and f4 to claim huge central space.",
+   "Kick your knight around to gain a lead in development."
+  ],
+  "structure": "White grabs lots of space early with pawns on c4, d4, and e5. Black fights back with ...d6, ...dxe5, or ...c5 to leave White's center stretched and fragile.",
+  "lines": [
+   {
+    "name": "Modern Variation",
+    "moves": "e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6",
+    "idea": "The Modern Variation is White's most common and solid reply. White develops naturally before expanding further with c4. Black pins the knight on f3, prepares ...O-O, and plans ...dxe5 or ...Nc6 to pressure d4.",
+    "notes": {
+     "7": "Develops calmly instead of pushing c4 and f4 right away.",
+     "8": "Pins the knight to put indirect pressure on d4.",
+     "10": "Supports the d5 square and opens the dark bishop.",
+     "14": "Tucks the knight away while eyeing c4 and d4."
+    }
+   },
+   {
+    "name": "Four Pawns Attack",
+    "moves": "e4 Nf6 e5 Nd5 d4 d6 c4 Nb6 f4 dxe5 fxe5 Nc6 Be3 Bf5 Nc3 e6",
+    "idea": "White throws four pawns into the center to try to refute Black's opening. Black fights back immediately with ...dxe5 and active pieces on c6 and f5. The goal is to prove White's big pawn wall is overextended.",
+    "notes": {
+     "9": "Completes the massive four-pawn wall across the center.",
+     "10": "Breaks up the center before White can finish developing.",
+     "12": "Hits d4 straight away with tempo-like pressure.",
+     "14": "Activates the bishop outside the chain before playing ...e6."
+    }
+   },
+   {
+    "name": "Exchange Variation",
+    "moves": "e4 Nf6 e5 Nd5 d4 d6 c4 Nb6 exd6 cxd6 Nc3 g6 Be3 Bg7 Rc1 O-O",
+    "idea": "White eases the tension by trading off the e5 pawn early. Recapturing with the c-pawn (Voronezh setup) gives Black an unbalanced position with a half-open c-file. Black plans ...Nc6, ...e5, or ...Bg4 to challenge White's center.",
+    "notes": {
+     "9": "Gives up the big e5 pawn to stay solid and safe.",
+     "10": "Creates fighting chances instead of a dull symmetrical game.",
+     "12": "Sets up a strong bishop on g7 aimed at d4.",
+     "16": "Safeguards the king before striking back with ...e5."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 Nf6 e5 Ne4 d3 Nc5 d4",
+    "idea": "Jumping to e4 instead of d5 wastes time. White's pawns chase the knight and take over the center for free.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Alekhine%27s_Defence"
+ },
+ {
+  "id": "petrov-defense",
+  "name": "Petrov Defense",
+  "side": "black",
+  "level": "beginner",
+  "moves": "1. e4 e5 2. Nf3 Nf6",
+  "summary": "The Petrov ignores defending e5 and immediately attacks White's e4 pawn instead. It leads to super solid, balanced games that have stood the test of top-level chess.",
+  "ideas": [
+   "Play ...d6 first before taking on e4 to avoid queen-pin traps.",
+   "Plant the knight firmly on e4 and keep a solid pawn on d5.",
+   "Develop smoothly with ...Be7, ...Nc6, and early castling.",
+   "Trade active White pieces to keep an easy, equal game."
+  ],
+  "opponent": [
+   "Attack along the e-file with Qe2 or Re1 while kings are uncastled.",
+   "Play c4 or Nc3 to break up your central d5 pawn."
+  ],
+  "structure": "Main lines are nearly symmetrical, with pawns on d4 versus d5 once e-pawns vanish. Black puts bishops on e7 and f5 or g4, keeping the king tucked safely on g8.",
+  "lines": [
+   {
+    "name": "Classical Variation",
+    "moves": "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5 Bd3 Nc6 O-O Be7 c4 Nb4",
+    "idea": "This is the main line and most trusted answer to 3. Nxe5. After regaining the e4 pawn, Black anchors the center with ...d5. Playing ...Nb4 breaks up White's strong d3 bishop or forces it to step back.",
+    "notes": {
+     "6": "Kicks the knight first so ...Nxe4 does not hit a pin.",
+     "8": "Wins back the pawn safely with active knight placement.",
+     "10": "Supports the e4 knight and claims equal center space.",
+     "15": "Attacks d5 to stir up tension in the center.",
+     "16": "Challenges the active bishop on d3 right away."
+    }
+   },
+   {
+    "name": "Nimzowitsch Attack (5. Nc3)",
+    "moves": "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7",
+    "idea": "White plays Nc3 to speed up development and castle queenside for an attack. Black happily trades knights and keeps a solid pawn wall without weaknesses. Black plans ...Nf6, ...c6, and steady counterplay.",
+    "notes": {
+     "9": "Offers doubled pawns in return for fast piece play.",
+     "10": "Simplifies the center and keeps Black's king safe.",
+     "12": "Prepares swift castling before White opens the board.",
+     "16": "Brings the knight toward f6 or c5 flexibly."
+    }
+   },
+   {
+    "name": "Modern Attack (3. d4)",
+    "moves": "e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 Nxe5 Nd7 Nxd7 Bxd7 O-O Bd6",
+    "idea": "White hits the center on move three instead of grabbing e5 right away. Black grabs e4 and props up the knight with ...d5. Trading knights on d7 leads to a comfortable, open position with easy development.",
+    "notes": {
+     "5": "Avoids the quiet Classical main line by opening the center.",
+     "6": "Takes the pawn and activates the knight immediately.",
+     "8": "Backs up the knight and grabs a share of the center.",
+     "10": "Challenges White's strong knight on e5 cleanly."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 e5 Nf3 Nf6 Nxe5 Nxe4 Qe2 Nf6 Nc6+",
+    "idea": "Taking on e4 immediately without playing ...d6 runs into Qe2 pinning the knight. Retreating the knight allows a discovered check on c6 that wins Black's queen.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Petroff_Defence"
+ },
+ {
+  "id": "philidor-defense",
+  "name": "Philidor Defense",
+  "side": "black",
+  "level": "beginner",
+  "moves": "1. e4 e5 2. Nf3 d6",
+  "summary": "The Philidor uses ...d6 to defend the e5 pawn firmly. It builds a solid, modest shelter that rewards patient defense and smart counterplay.",
+  "ideas": [
+   "Castle quickly so White cannot target your king in the center.",
+   "Trade the center pawn if you want an easier, less cramped game.",
+   "Use the ...c6 and ...Nbd7 setup if you keep the center closed.",
+   "Watch out for early attacks on f7 and the d-file."
+  ],
+  "opponent": [
+   "Open the center early with d4 to exploit your cramped bishops.",
+   "Aim the bishop and knight at f7 if you delay castling."
+  ],
+  "structure": "In Exchange lines, Black keeps pawns on c7 and d6 while White holds more room on e4. In Hanham lines, pawns form a sturdy shield on c6, d6, and e5.",
+  "lines": [
+   {
+    "name": "Exchange Variation",
+    "moves": "e4 e5 Nf3 d6 d4 exd4 Nxd4 Nf6 Nc3 Be7 Be2 O-O O-O Re8",
+    "idea": "Trading on d4 is the simplest and most common way to play the Philidor. Black avoids getting squeezed behind locked pawns and puts pressure on White's e4 pawn. From here, Black develops with ...Bf8 or ...Nc6.",
+    "notes": {
+     "6": "Releases tension right away to get room for pieces.",
+     "8": "Develops with tempo by attacking White's e4 pawn.",
+     "10": "Prepares fast castling to get the king safe.",
+     "14": "Lines the rook up against White's e4 pawn."
+    }
+   },
+   {
+    "name": "Hanham Variation",
+    "moves": "e4 e5 Nf3 d6 d4 Nd7 Bc4 c6 O-O Be7 Nc3 Ngf6 a4 O-O",
+    "idea": "Black refuses to trade in the center and guards e5 with a knight on d7. This creates a tough, compact fortress similar to closed Ruy Lopez setups. Black plans ...Qc7 and ...h6 while looking for counterplay.",
+    "notes": {
+     "6": "Defends e5 solidly without giving up the center.",
+     "8": "Stops White's bishop or knight from jumping to d5 or b5.",
+     "12": "Develops the knight safely while keeping e5 protected.",
+     "13": "Prevents Black from expanding easily with ...b5."
+    }
+   },
+   {
+    "name": "Nimzowitsch Variation",
+    "moves": "e4 e5 Nf3 d6 d4 Nf6 dxe5 Nxe4 Qd5 Nc5 Bg5 Be7 exd6 Qxd6",
+    "idea": "Black ignores the d4 pawn and hits e4 directly instead. When White opens the center with dxe5, the game turns sharper and more tactical than the quiet Exchange line. Black trades queens or develops actively to equalize.",
+    "notes": {
+     "6": "Counterattacks e4 instead of passively guarding e5.",
+     "8": "Grabs the pawn back and keeps the position open.",
+     "9": "Attacks both the e4 knight and the f7 pawn at once.",
+     "14": "Offers a queen trade to reach a safe middlegame."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "e4 e5 Nf3 d6 Bc4 Bg4 Nc3 g6 Nxe5 Bxd1 Bxf7+ Ke7 Nd5#",
+    "idea": "Taking the queen walks into Legal's Mate. The bishop and two knights trap the king on e7, so check for a knight capture on e5 before trusting a pin.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Philidor_Defence"
+ },
+ {
+  "id": "queens-gambit-declined",
+  "name": "Queen's Gambit Declined",
+  "side": "black",
+  "level": "beginner",
+  "moves": "1. d4 d5 2. c4 e6",
+  "summary": "The Queen's Gambit Declined is one of the oldest and most trusted defenses against 1. d4. It gives a rock-solid center and teaches classic positional chess.",
+  "ideas": [
+   "Castle short quickly and protect the d5 pawn firmly.",
+   "Free your light-squared bishop later with ...c5 or ...b6.",
+   "Trade pieces when cramped so you get comfortable breathing room.",
+   "Fight against White's queenside pawn attack in Exchange lines."
+  ],
+  "opponent": [
+   "Pin the f6 knight with Bg5 to pressure your d5 pawn.",
+   "Use b4 and b5 in Exchange lines to create weak queenside pawns."
+  ],
+  "structure": "Black keeps a strong central pawn on d5 backed up by e6 and often c6. The main challenge is waking up the c8 bishop once the center opens.",
+  "lines": [
+   {
+    "name": "Orthodox Defense",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Rc1 c6 Bd3 dxc4 Bxc4 Nd5",
+    "idea": "This is the classic backbone of the Queen's Gambit Declined. Black waits until White moves the f1 bishop before taking on c4 so White spends an extra turn recapturing. Then ...Nd5 trades pieces to relieve the cramp.",
+    "notes": {
+     "8": "Breaks the pin on the f6 knight and prepares castling.",
+     "12": "Supports the center and avoids blocking the c-pawn.",
+     "16": "Waits until Bd3 moves so Bxc4 costs White a tempo.",
+     "18": "Forces helpful trades to give Black's cramped pieces room."
+    }
+   },
+   {
+    "name": "Exchange Variation",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O Qc2 Re8",
+    "idea": "White clears the d5 square to form the famous Carlsbad pawn structure. This opens Black's light-squared bishop diagonal, though White plans a queenside minority attack with b4 and b5. Black answers by preparing ...Nf8-e6 and kingside play.",
+    "notes": {
+     "7": "Fixes the pawns early to set up the minority attack plan.",
+     "8": "Frees the c8 bishop diagonal for later activity.",
+     "10": "Supports d5 strongly before developing the rest of the pieces.",
+     "18": "Centralizes the rook and clears f8 for the knight."
+    }
+   },
+   {
+    "name": "Tartakower Variation",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 Bh4 b6 cxd5 Nxd5 Bxe7 Qxe7",
+    "idea": "Black solves the problem of the c8 bishop by fianchettoing it to b7. After trading pieces in the center, Black gets an active queen and easy development. Later, Black pushes ...c5 to open the board completely.",
+    "notes": {
+     "12": "Asks the bishop where it wants to go right away.",
+     "14": "Prepares to activate the c8 bishop on the long diagonal.",
+     "16": "Trades down pieces and keeps the position open and active.",
+     "18": "Gets the queen working and connects the rooks."
+    }
+   },
+   {
+    "name": "Punish this mistake",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 Nxd5 Nxd5 Bxd8 Bb4+ Qd2 Bxd2+ Kxd2 Kxd8",
+    "idea": "White falls for the famous Elephant Trap by thinking the f6 knight is pinned. After taking the queen, Black checks with ...Bb4+, wins the queen back, and finishes a full knight ahead.",
+    "notes": {},
+    "trap": "punish"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Queen%27s_Gambit_Declined"
+ },
+ {
+  "id": "slav-defense",
+  "name": "Slav Defense",
+  "side": "black",
+  "level": "intermediate",
+  "moves": "1. d4 d5 2. c4 c6",
+  "summary": "The Slav guards d5 with the c-pawn instead of the e-pawn. That keeps Black's light-squared bishop free right from the start while maintaining a rock-solid center.",
+  "ideas": [
+   "Bring the light-squared bishop out to f5 before playing ...e6.",
+   "Capture on c4 at the right moment to gain space or force a4.",
+   "Challenge White's center with ...e5 or ...c5 once castled.",
+   "Keep your pawn structure healthy and aim for safe development."
+  ],
+  "opponent": [
+   "Play Qb3 if you push ...Bf5 too early while c6 and d5 are exposed.",
+   "Play a4 to stop you from holding the c4 pawn with ...b5."
+  ],
+  "structure": "Black keeps pawns on c6, d5, and often e6 once the c8 bishop escapes to f5. Knights usually develop to f6 and d7, with the dark bishop on b4 or e7.",
+  "lines": [
+   {
+    "name": "Main Line (Dutch Variation)",
+    "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4 Bf5 e3 e6 Bxc4 Bb4 O-O O-O",
+    "idea": "Taking on c4 first stops White's Qb3 threat against b7 and d5. Black then places the bishop smoothly on f5 before closing the door with ...e6. Play moves into a rich positional fight where Black prepares ...Nbd7 and ...c5.",
+    "notes": {
+     "8": "Opens space and waits for a4 before bringing out the bishop.",
+     "9": "Prevents Black from keeping the pawn with ...b5.",
+     "10": "Activates the light-squared bishop safely outside the chain.",
+     "14": "Pins the c3 knight and controls the central e4 square."
+    }
+   },
+   {
+    "name": "Exchange Variation",
+    "moves": "d4 d5 c4 c6 Nf3 Nf6 cxd5 cxd5 Nc3 Nc6 Bf4 Bf5 e3 e6",
+    "idea": "White clears the center early for a calm, symmetric position. This takes away much of the sharp theory and lets both sides develop easily. Black mirrors White's setup and aims for a smooth, equal middlegame.",
+    "notes": {
+     "8": "Creates a balanced structure and frees the c6 square.",
+     "10": "Develops actively toward the center without worries.",
+     "12": "Matches White's bishop so neither side owns the diagonal.",
+     "14": "Supports d5 and prepares ...Bb4 or ...Bd6."
+    }
+   },
+   {
+    "name": "Quiet Variation (4. e3)",
+    "moves": "d4 d5 c4 c6 Nf3 Nf6 e3 Bf5 Nc3 e6 Nh4 Bg6 Nxg6 hxg6",
+    "idea": "White locks the center quietly with e3 instead of pushing Nc3 first. That lets Black bring the bishop out to f5 immediately with zero Qb3 trouble. Even after trading the bishop, Black gets an open h-file and solid structure.",
+    "notes": {
+     "7": "Skips the aggressive Nc3 lines for a steady positional game.",
+     "8": "Comes out immediately since Qb3 is less dangerous here.",
+     "11": "Hunts the strong bishop to gain the bishop pair.",
+     "14": "Opens the h-file for Black's rook as compensation."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 Bf5 cxd5 cxd5 Qb3",
+    "idea": "Bringing the bishop out before taking on c4 leaves b7 without a defender. The queen on b3 hits b7 and d5 together, so Black has to go passive or give up a pawn.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Slav_Defense"
+ },
+ {
+  "id": "kings-indian-defense",
+  "name": "King's Indian Defense",
+  "side": "black",
+  "level": "intermediate",
+  "moves": "1. d4 Nf6 2. c4 g6",
+  "summary": "The King's Indian invites White to build a big center while Black tucks the king away behind a fianchetto. It often turns into an all-out race on opposite wings.",
+  "ideas": [
+   "Fianchetto the bishop on g7 and castle early.",
+   "Strike back at White's big center with ...e5 or ...c5.",
+   "When the center locks with d5, attack White's king with ...f5 and ...g5.",
+   "Move the f6 knight out of the way to launch the f-pawn."
+  ],
+  "opponent": [
+   "Lock the center with d5 and burst open your queenside with c5.",
+   "Use f3 and Be3 to keep the center firm and launch g4."
+  ],
+  "structure": "When White pushes d5 against ...e5, pawns lock in a slanted wall. White's pawn chain points at the queenside (b4, c5), while Black's chain points at White's king (...f5, ...f4, ...g5).",
+  "lines": [
+   {
+    "name": "Classical (Mar del Plata)",
+    "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 f3 f5",
+    "idea": "This is the most iconic attacking battle in the King's Indian. White shuts the center with d5 and prepares to storm the queenside with Nd3 and c5. Black immediately clears the f-file and throws ...f5, ...f4, and ...g5 at White's king.",
+    "notes": {
+     "12": "Hits White's center and dares White to push d5.",
+     "15": "Locks the center and kicks the c6 knight aside.",
+     "17": "Clears f3 and heads to d3 to back up the c5 break.",
+     "18": "Moves the knight so Black can finally push ...f5.",
+     "20": "Starts Black's trademark storm toward the white king."
+    }
+   },
+   {
+    "name": "Sämisch Variation",
+    "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f3 O-O Be3 e5 Nge2 Nbd7 Qd2 c6",
+    "idea": "White plays f3 to hold e4 like a rock and stop ...Ng4. That also lets White line up Be3 and Qd2 for either queenside castling or a slow squeeze. Black answers flexibly with ...e5, ...Nbd7, and ...c6 preparing ...a6 and ...b5.",
+    "notes": {
+     "9": "Solidly defends e4 and prepares Be3, Qd2, and g4 ideas.",
+     "13": "Develops smoothly without blocking the f3 pawn.",
+     "14": "Supports ...e5 and stays ready to jump to b6 or c5.",
+     "16": "Prepares queenside play with ...a6 and ...b5."
+    }
+   },
+   {
+    "name": "Fianchetto Variation",
+    "moves": "d4 Nf6 c4 g6 Nc3 Bg7 Nf3 d6 g3 O-O Bg2 Nbd7 O-O e5 e4 c6",
+    "idea": "White matches Black's fianchetto on g2 for a calmer, positional game. That slows down wild kingside attacks and focuses play on central squares. Black builds solidly with ...Nbd7, ...e5, and ...c6, then activates the rook and queen.",
+    "notes": {
+     "9": "Chooses steady positional pressure over a wild pawn race.",
+     "12": "Backs up the ...e5 push right away.",
+     "14": "Claims equal central space without letting White run free.",
+     "16": "Guards d5 and opens the queen toward a5 or b6."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Be2 O-O Bg5 e5 dxe5 dxe5 Qxd8 Rxd8 Nd5",
+    "idea": "Against the Bg5 setup the usual ...e5 is too early. After the queens come off, the knight on d5 hits the pinned f6 knight and the c7 pawn. Play ...c5 or ...h6 first.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/King%27s_Indian_Defence"
+ },
+ {
+  "id": "nimzo-indian-defense",
+  "name": "Nimzo-Indian Defense",
+  "side": "black",
+  "level": "intermediate",
+  "moves": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4",
+  "summary": "The Nimzo-Indian pins White's knight right on move three to control e4 without committing central pawns. It is famous for flexible, sound play that suits any style.",
+  "ideas": [
+   "Prevent White from building an easy center with e4.",
+   "Trade bishop for knight when it leaves White with weak doubled c-pawns.",
+   "Target weak pawns on c4 using ...b6, ...Ba6, and ...Na5.",
+   "Strike back at White's center with ...d5 or ...c5."
+  ],
+  "opponent": [
+   "Grab the bishop pair and build a strong central attack with e4 and f3.",
+   "Use Qc2 to avoid doubled pawns when you capture on c3."
+  ],
+  "structure": "Often White accepts doubled c-pawns (c3 and c4) after ...Bxc3+. Black replies with pawns on c5, d6, and e6, creating a light-square blockade against White's weak c4 pawn.",
+  "lines": [
+   {
+    "name": "Rubinstein Variation (4. e3)",
+    "moves": "d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 Nf3 c5 O-O Nc6 a3 Bxc3 bxc3 dxc4 Bxc4 Qc7",
+    "idea": "The Rubinstein is the most popular and reliable line against the Nimzo-Indian. White finishes kingside development cleanly instead of forcing the bishop right away. Black hits the center with ...d5 and ...c5, then plans ...e5.",
+    "notes": {
+     "7": "Opens the light bishop for quick kingside castling.",
+     "10": "Stakes a firm claim in the center right away.",
+     "12": "Builds strong pressure against White's d4 pawn.",
+     "16": "Takes the knight now that White spent a turn on a3.",
+     "20": "Eyes the c4 bishop and prepares a central ...e5 push."
+    }
+   },
+   {
+    "name": "Classical Variation (4. Qc2)",
+    "moves": "d4 Nf6 c4 e6 Nc3 Bb4 Qc2 O-O a3 Bxc3+ Qxc3 b6 Bg5 Bb7 f3 d6",
+    "idea": "White puts the queen on c2 to stop Black from doubling the c-pawns. Black castles calmly, hands White the bishop pair, and fianchettos on b7 to control e4. Play stays rich and balanced with ...Nbd7 and ...c5 coming.",
+    "notes": {
+     "7": "Keeps pawns clean by preparing Qxc3 if Black trades.",
+     "10": "Trades the pinned knight so Black can develop quickly.",
+     "12": "Sets up ...Bb7 to fight directly for the e4 square.",
+     "16": "Guards e5 and keeps a flexible pawn chain."
+    }
+   },
+   {
+    "name": "Sämisch Variation (4. a3)",
+    "moves": "d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 c5 e3 Nc6 Bd3 O-O Ne2 b6 O-O Ba6",
+    "idea": "White forces the trade immediately, taking doubled c-pawns in exchange for the bishop pair. Black uses a textbook plan to target White's weak c4 pawn with ...c5, ...b6, ...Ba6, and ...Na5. It is a classic tug-of-war.",
+    "notes": {
+     "7": "Asks the bishop to trade or retreat right away.",
+     "10": "Stops White's center from rolling forward unchecked.",
+     "16": "Prepares ...Ba6 to attack the weak c4 pawn.",
+     "18": "Directly locks down on White's fixed c4 weakness."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "d4 Nf6 c4 e6 Nc3 Bb4 a3 Ba5 b4 Bb6 c5",
+    "idea": "Retreating to a5 instead of taking on c3 loses a piece. White's pawns on b4 and c5 trap the bishop.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Nimzo-Indian_Defence"
+ },
+ {
+  "id": "dutch-defense",
+  "name": "Dutch Defense",
+  "side": "black",
+  "level": "intermediate",
+  "moves": "1. d4 f5",
+  "summary": "The Dutch hits the e4 square on move one and signals a fighting, unbalanced game. Black trades a bit of kingside safety for strong attacking chances on that wing.",
+  "ideas": [
+   "Control the e4 square and prevent an easy e4 push by White.",
+   "Build toward a kingside attack using ...e5 or a knight jump to e4.",
+   "Pick a clear setup: Leningrad (...g6), Stonewall (...d5), or Classical (...e6).",
+   "Keep an eye on the weakened e8-h5 diagonal around your king."
+  ],
+  "opponent": [
+   "Fianchetto on g2 to fire down the long diagonal at your queenside.",
+   "Use sharp early strikes like 2. e4 or 2. Bg5 against your kingside."
+  ],
+  "structure": "Depending on the line, Black plays a King's Indian shell (...g6, ...d6), a rigid pawn wall (...c6, ...d5, ...e6, ...f5), or a flexible ...e6 and ...d6 chain.",
+  "lines": [
+   {
+    "name": "Leningrad Variation",
+    "moves": "d4 f5 c4 Nf6 g3 g6 Bg2 Bg7 Nf3 O-O O-O d6 Nc3 c6",
+    "idea": "The Leningrad is Black's sharpest and most popular Dutch setup. It borrows the dark-squared bishop fianchetto from the King's Indian while keeping f5 active. Black plans ...Qe8 and ...e5 to open the center and launch a kingside attack.",
+    "notes": {
+     "6": "Prepares a strong fianchetto aimed straight down the center.",
+     "8": "Controls d4 and backs up the future ...e5 break.",
+     "12": "Prepares ...e5 and clears d7 for flexible piece moves.",
+     "14": "Stops Nd5 and supports ...e5 or queen moves."
+    }
+   },
+   {
+    "name": "Stonewall Variation",
+    "moves": "d4 f5 c4 Nf6 g3 e6 Bg2 d5 Nf3 c6 O-O Bd6 b3 Qe7",
+    "idea": "Black locks up the light squares with pawns on c6, d5, e6, and f5. That turns e4 into a dream outpost for Black's knight. Playing ...Qe7 stops White from trading off Black's good dark bishop with Ba3.",
+    "notes": {
+     "8": "Builds the trademark Stonewall clamp on the e4 square.",
+     "10": "Solidly supports d5 and creates a sturdy pawn chain.",
+     "12": "Aims the bishop directly toward White's kingside.",
+     "14": "Covers a3 to stop White trading Black's dark bishop."
+    }
+   },
+   {
+    "name": "Classical Variation",
+    "moves": "d4 f5 c4 Nf6 g3 e6 Bg2 Be7 Nf3 O-O O-O d6 Nc3 Qe8",
+    "idea": "This traditional approach keeps Black's pawns flexible without rushing ...d5 or ...g6. The queen steps to e8 to swing toward g6 or h5 for a kingside attack. It is sturdy, logical, and great for active middlegames.",
+    "notes": {
+     "5": "White fianchettos to pressure the weakened light squares.",
+     "8": "Develops smoothly and gets ready for early castling.",
+     "12": "Keeps options open for ...e5 or ...Ne4 later.",
+     "14": "Shifts the queen toward g6 or h5 to attack the king."
+    }
+   },
+   {
+    "name": "Avoid this mistake",
+    "moves": "d4 f5 Bg5 e6 Bxd8",
+    "idea": "After 2. Bg5 the move ...e6 opens the diagonal to the queen, so White takes her for nothing. Play ...g6, ...h6 or ...Nf6 instead.",
+    "notes": {},
+    "trap": "avoid"
+   }
+  ],
+  "more": "https://en.wikipedia.org/wiki/Dutch_Defence"
+ }
+]
